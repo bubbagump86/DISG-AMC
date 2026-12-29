@@ -23,93 +23,93 @@
     },
     "latest_news": [
       {
-        "date": "2026-12-28",
-        "headline": "OpenAI Investors See 'Crunch Period' Ahead For Trillion-Dollar IPO Target: Report - Investor's Business Daily",
-        "summary": "OpenAI Investors See 'Crunch Period' Ahead For Trillion-Dollar IPO Target: Report Investor's Business Daily",
-        "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wQ0MwQTI4U1RGNkZZWDNlRHFuY1NqWGk2UmMzeV9kbFZuZVRJRnFqYlBHMXFHUS1rVzZ6MWtZTTV0eEVrYUZqSThxNHNRWkdjc2FUaHNMTTR4SEF0ZS1UUHIxenFneTJscDR2M1ZvNk1wVlc0eDBMOEhMcXJmNU0?oc=5",
-        "source_name": "Investor's Business Daily",
-        "source_url": "https://www.investors.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030 - The Motley Fool",
-        "summary": "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030 The Motley Fool",
-        "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzlWTkF5bmZ1elNVMEQ4TmRBZDZBbjVzb3c5cXI4R1BGT0IxN2VDdUs4MHFscEhSN2xmdFVvMnpvd2NJSWFvci1XRkNUTE1YbkR1VFhLdXZrYl9uTFlCY2J4R3JUSXNXUi10R1NMMFFMcjhtdHV4ZWJCWU5UYnpmMjVnYmoySnhRYkJZdDNyclpZNlJpRGJ0WlNBd2pzLS1MSU5pUGZ3elZ6YV9HS3c?oc=5",
-        "source_name": "The Motley Fool",
-        "source_url": "https://www.fool.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode - Digital Trends",
-        "summary": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode Digital Trends Anthropic caught hiding device-scanning module in Claude Desktop, faces backlash Cybernews It’s Official. I’m a Widget Guy Now WIRED",
-        "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVy1fQ0Y4dVpwRGJaM2loVmxyMmZnN2dONkVELVlrZk1SZmZvZEVZTkpvZE52YjVoclZJSkNHcEZQd0Z6TzVYUFFmcXR5UnBpMEpGazdBcmg1QU9od1NHeUZpV0doUXZfYno3TDhkZi1PN3NCai0wTGtmYzQ3ckVCdnd3Q2RnVTBJd3JZdDNrQkZUTTlkS0t0UjR6a2xSV1h4NVpBSGhCVEg3OVRTRml4ZmdBTEd4S015M1ZiSUJld1BsZS1ZWWgtT0xKRnptT2R2R0tsemxwNVJmeWt1?oc=5",
-        "source_name": "Digital Trends",
-        "source_url": "https://www.digitaltrends.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Opinion | I Would Have Made a Great Tech Overlord - The New York Times",
-        "summary": "Opinion | I Would Have Made a Great Tech Overlord The New York Times",
-        "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83OE9FTGk5SlBnSmx4bm90TV9hUmxTQTR4eTlNNDFMbEF1YW1FYzVpaVlRMTBFWVBtR3l0Y1R3YjljMnQtd05NQ0lHTTNSb2dVaGZ6NnZLakt3RE1nXzdtbHBWSS13QV9IYWY4cGpocGRlX0VX?oc=5",
-        "source_name": "The New York Times",
-        "source_url": "https://www.nytimes.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Anthropic Alienates Safety Researchers with Latest Blocks - The Information",
-        "summary": "Anthropic Alienates Safety Researchers with Latest Blocks The Information",
-        "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
-        "source_name": "The Information",
-        "source_url": "https://www.theinformation.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "The AI race to where? - The Verge",
-        "summary": "The AI race to where? The Verge",
-        "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmlyVDR2aG9UaFFsQUttcHNscy1fY3F5dHJJODRZUkY4UF8yVWp5VF9wZHdlWUJlWUtZajhoUkQ2NWZzRVZ0OUVBX1RvTTAwaEFTMk1GcXp2b1laemFlQ1VpTnY2ajEybjFEblV4Z0dYTGFOb1RQRTdrTlF5YnlRSER5RzFDT3Q1d1dXS2x5OUhZSVUxMzBXUQ?oc=5",
+        "date": "2026-12-29",
+        "headline": "Anthropic removes Claude feature that silently scanned your devices - The Verge",
+        "summary": "Anthropic removes Claude feature that silently scanned your devices The Verge Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test Decrypt Anthropic admits undisclosed data tracking of Claude users Yahoo Finance",
+        "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5",
         "source_name": "The Verge",
         "source_url": "https://www.theverge.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads - South China Morning Post",
-        "summary": "Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads South China Morning Post",
-        "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHhQZXV3VUlnNnVHZTY5YTFRSnJ4Ym45bEJjWEV4UHhINERpUnlLQm11RzFsTUtJbXVjSkVOUnRKZFZ2a0lBN1BOSS1Ja2ZLU3c0d05GRG9zb01ndWJObkpFckZwTkZyMUNPSjA2Y0VTeU03QTBtQ2MwU01TX0VNQWFVOE5IeWR0NDJ3SlR4S29WYm50d0ZfQmhKNlF2Vl9vdU5HZ0VkYVVNU1pnRWlEYUhieHktMDJYSXpva3IwVnNja19Fa1BrSERHX0NDMlVP0gHQAUFVX3lxTE9EQmswOFU1d3VWbFVuejV3TUJ4N0JrS3JyVUJtdURaUGd2Y2xCRE52UEZzRlZLNkY5eVRHTEo5MTZnaUxCSzhBeFpaMlhNYlNHTDRXczFvb0x5NllWbUF2YTNnckhJTE94dzNPc1NZaVRfbmZVRGg2SnIwaFBHdkNpV1NxcW56YWI2YVQtVEVMbFhRY2dUaHBVWUVsbi1BOUFaU05MdDNsbWFLcUJqelV1NEhsNi1HWGFiRnFpS0xVV2U4eW5ra295ODItTFJsZzg?oc=5",
-        "source_name": "South China Morning Post",
-        "source_url": "https://www.scmp.com",
+        "date": "2026-12-29",
+        "headline": "AI labs like Anthropic chasing a $100 trillion prize: ARK's Brett Winton - CNBC",
+        "summary": "AI labs like Anthropic chasing a $100 trillion prize: ARK's Brett Winton CNBC",
+        "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYW1fNTE3bnExZjNYallZNG1iQmtDVTJPTHZETzVxYWkyYjFlcGRwTXVnZ0lFcjFiVHFUMjhHdVp3Mk8xdEE2SWkydTlyU005bXBfZUt6WVFSdjRKZ29wbVF0ZE9SdWZMeGxnZGNkbV9KOEdibEdqNHpaTE1fTU0tVlYyaFNac3ZlTmJNZUtKV1pBLTNfY0ZLUVBtLXFuWEtkenpHb2Z3ZFJNR2QyeU9TNEl3?oc=5",
+        "source_name": "CNBC",
+        "source_url": "https://www.cnbc.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety - Bloomberg.com",
-        "summary": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety Bloomberg.com",
-        "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+        "date": "2026-12-29",
+        "headline": "Could Investing $5,000 in Anthropic Help Make You a Millionaire? - The Motley Fool",
+        "summary": "Could Investing $5,000 in Anthropic Help Make You a Millionaire? The Motley Fool",
+        "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFlta1FLcXB0OE5LdVpNeTNucnpPRGZydTIzR2ZjamdjQWVaVjJaZlJ4WkRDMDFnN1BXd3k1SWFNYlpqU3lqcnBKcFFsX3VmcVNySHZSUkNXQnhvN3NXSEJ0ckxNSGNUUVhqeU8zZDZWR21uUmNkRDdYZTNOelNlckVpRkhsRDRPNDE4NVVlcHFwVjQ1VnVrbHd4MjBvNXEyNTVfNGowWQ?oc=5",
+        "source_name": "The Motley Fool",
+        "source_url": "https://www.fool.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Zacks Investment Ideas feature highlights: SpaceX, Anthropic and Meta Platforms - Yahoo Finance",
+        "summary": "Zacks Investment Ideas feature highlights: SpaceX, Anthropic and Meta Platforms Yahoo Finance",
+        "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX25WTi1PdzVRS3VzM3RpcUFzMEY5cXFFazBXbUFXSkstTWdJWVhnbUJMMnZLR1pmVGxNMWhKbUg0T1hyTkt4VUVJZHVyTTdfSnc4SExzVmtTOF9WMjNvdlFTR2F3NWVFbE1vNURWeUtIcXpzaHJReDEwVks1R1RucThDVUh5QVhtZjZiRUdnR0U2TWhCOTc1bjU5SmkzbXd4X0hHRjVqdW9QUQ?oc=5",
+        "source_name": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades - WSJ",
+        "summary": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades WSJ",
+        "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmJ4ME9hYVVENFcxdVBIQktkRi05WGt6Y1RiNU1vYkI1SFBFNVRsazU5VWc0VldoOVhwMGFzVVdvZUs2OThZWjRQemVmMUJDaU1SeDFDdWJSb3c3SUdZTWdmZy1sZ2o0U0ktUjU2OXg3a1M5dlU3MVdDeEV0RFRWSDBR?oc=5",
+        "source_name": "WSJ",
+        "source_url": "https://www.wsj.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+        "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
+        "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+        "source_name": "Reuters",
+        "source_url": "https://www.reuters.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "‘Good Enough’ AI Will Rattle the Top Labs in 2027 - Bloomberg.com",
+        "summary": "‘Good Enough’ AI Will Rattle the Top Labs in 2027 Bloomberg.com",
+        "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3Z2NUc1QTNuUGNuMFhlNjdBYk1ER2NlbmlQNVR1Zm1DYkgwYVpGejFrLWY0YjRXUXZtUElkc0UxdzJMNThjaXJEUTVkbkZtWEhDVzlxdkp5WnNEZU54N2txaEFvQy04ZWM5MTRFRlFLUFQ4TkY2cURYZ0FOMXNPb0VqUVRIUXFTVXItU0JUY1ZreDR6SUM2aXI2ZEJsYVlCZ1k1RDVKMWNMNjFrVk4ydkJBLTBfelZkUmJhbg?oc=5",
         "source_name": "Bloomberg.com",
         "source_url": "https://www.bloomberg.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "“When you picture Anthropic, you should picture a company of... - Kottke.org",
-        "summary": "“When you picture Anthropic, you should picture a company of... Kottke.org",
-        "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNMnhQalQ1SG4wX1VpaFlQSjl1WG1hYlFnRHlYcE8xZ3E1Q0JpdkFJY3h4U2RFeUxYQkNoU1ZQaTVSbmw3UnlxREl4andxUGNWdG1jN1NPa1k3YnFzSzdUdzg3LWwyM2ZZSEE?oc=5",
-        "source_name": "Kottke.org",
-        "source_url": "https://kottke.org",
+        "date": "2026-12-29",
+        "headline": "Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios",
+        "summary": "Claude users are canceling in fury over Anthropic's hidden tracking tool Axios",
+        "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+        "source_name": "Axios",
+        "source_url": "https://www.axios.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem - Yahoo Finance",
-        "summary": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem Yahoo Finance",
-        "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5",
-        "source_name": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com",
+        "date": "2026-12-29",
+        "headline": "Anthropic shuts down Claude device-scanning test, admits it went too far - Cybernews",
+        "summary": "Anthropic shuts down Claude device-scanning test, admits it went too far Cybernews",
+        "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZDNEak96dk9mRHJYWlhkdS0xa1dkdjVBTTFKd1o1SFFQdTRlbEpORE55eG9JbGZtR3NPUmJnUGlMMzBUR1ltUmlRMFFhbzRhUi1JWDR4M2dVVjN5aTFPLWF1NU5iNHRlX1NMYzRsd21seHZuMEJNS2NxYnZDNkRVcVhZZw?oc=5",
+        "source_name": "Cybernews",
+        "source_url": "https://cybernews.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
+        "summary": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details CyberSecurityNews",
+        "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
+        "source_name": "CyberSecurityNews",
+        "source_url": "https://cybersecuritynews.com",
         "feed": "Google News"
       }
     ],
@@ -165,93 +165,93 @@
     },
     "latest_news": [
       {
-        "date": "2026-12-28",
-        "headline": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem - Yahoo Finance",
-        "summary": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem Yahoo Finance OpenAI’s rocky road to IPO Financial Times Cerebras Stock's Biggest Risk Is Its OpenAI Delay Yahoo Finance",
-        "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5",
-        "source_name": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com",
+        "date": "2026-12-29",
+        "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+        "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
+        "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+        "source_name": "Reuters",
+        "source_url": "https://www.reuters.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "The AI race to where? - The Verge",
-        "summary": "The AI race to where? The Verge",
-        "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmlyVDR2aG9UaFFsQUttcHNscy1fY3F5dHJJODRZUkY4UF8yVWp5VF9wZHdlWUJlWUtZajhoUkQ2NWZzRVZ0OUVBX1RvTTAwaEFTMk1GcXp2b1laemFlQ1VpTnY2ajEybjFEblV4Z0dYTGFOb1RQRTdrTlF5YnlRSER5RzFDT3Q1d1dXS2x5OUhZSVUxMzBXUQ?oc=5",
-        "source_name": "The Verge",
-        "source_url": "https://www.theverge.com",
+        "date": "2026-12-29",
+        "headline": "Michael Burry Warned Oracle 'Could Fail' if OpenAI Did. Sam Altman's OpenAI Reportedly Just Missed Its Own Targets. Here's What It Means for a Retiree With 1,000 Shares - 24/7 Wall St.",
+        "summary": "Michael Burry Warned Oracle 'Could Fail' if OpenAI Did. Sam Altman's OpenAI Reportedly Just Missed Its Own Targets. Here's What It Means for a Retiree With 1,000 Shares 24/7 Wall St.",
+        "source": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb1hhWXZld0RJOUVEOFc0LWo5eURVU1VnZEFPRlU0bXpDVTBqeWk0TDNSa2xkLUFqLXo2NWdEcC11eFBIekgzU3ZvZWl5Z1V5bkVkeno4dHBzNTluTFQ2WFdNVW1CU1J4UDBYdk5CTzgyRkRlV3IyS1Y5X2dSRGw3Wk8wZDFUdWhwZXM4SVctaG0xRzlGNUQ0ZkpISjczTGhOcXhlYUU1bkt3NC1XZXoyeDdOMTBjTG1fT080UEt4dXBYZzIydG5UNzZEOWM1VFZIV3N0dGpzTnlOSk93UVdKZHdZczhOWmZLdGNwMXhCX0hWbm9nUkVoc0RUMlRVTFd3U0tlYjZ1QmtyNEFyRkt5S3J5NHlsQ3FIeHZCYlAydWo5RmpWUllpZDJ6OWJqZw?oc=5",
+        "source_name": "24/7 Wall St.",
+        "source_url": "https://247wallst.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Guns, Gold, Land: Why Are The People Building AI Reportedly Stocking Up? - NDTV",
-        "summary": "Guns, Gold, Land: Why Are The People Building AI Reportedly Stocking Up? NDTV",
-        "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmMzMXRqdHd5Ynptbng3UTMwM3ZSdTRJVVQzVFJTUVUteW9aZThRZUNPRnBsWFZjQXJkOHdiNm9LN1dDU1dUR1RtVUtXNElLTG9IVWZTX2d1Rm4xaTdyajVod1dRdmsxc09vU0Vja2s0Y2F6cGxHVGhQWVZNVk9SeUc4d2NabEhROXVMdkQtY2FCLTE2OW8xWWk0Skd3NVZVNkpYSGNMZ0dpSS1uX2RPcA?oc=5",
-        "source_name": "NDTV",
-        "source_url": "https://www.ndtv.com",
+        "date": "2026-12-29",
+        "headline": "‘Good Enough’ AI Will Rattle the Top Labs in 2027 - Bloomberg.com",
+        "summary": "‘Good Enough’ AI Will Rattle the Top Labs in 2027 Bloomberg.com",
+        "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3Z2NUc1QTNuUGNuMFhlNjdBYk1ER2NlbmlQNVR1Zm1DYkgwYVpGejFrLWY0YjRXUXZtUElkc0UxdzJMNThjaXJEUTVkbkZtWEhDVzlxdkp5WnNEZU54N2txaEFvQy04ZWM5MTRFRlFLUFQ4TkY2cURYZ0FOMXNPb0VqUVRIUXFTVXItU0JUY1ZreDR6SUM2aXI2ZEJsYVlCZ1k1RDVKMWNMNjFrVk4ydkJBLTBfelZkUmJhbg?oc=5",
+        "source_name": "Bloomberg.com",
+        "source_url": "https://www.bloomberg.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Former Facebook CTO Bret Taylor says Sheryl Sandberg's advice ‘practically slapped me in the face’ — and leveled up his career - Business Insider",
-        "summary": "Former Facebook CTO Bret Taylor says Sheryl Sandberg's advice ‘practically slapped me in the face’ — and leveled up his career Business Insider",
-        "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZzkyb2kxVEQtOW8zdmFuSTBSdnNGeEUwWEtoVDk4VS05TUl1Y3NiNURjSWdiMG9jbk5Oa3BRNklwYjlickZSWVlNV3lSck00MXp2WHhsZE1JaE1UdnZNMk9INzh4R19HUEIzaW9EaFliTndXQU5COXZNT01aTzBWZFM4QnVTNzl3WEFwaHYxQkhFaVpFckVJb0VUWDFjWUswWTZ3SzFnNmlOam1iS2lV?oc=5",
-        "source_name": "Business Insider",
-        "source_url": "https://www.businessinsider.com",
+        "date": "2026-12-29",
+        "headline": "Monster of 2026: OpenAI - Mother Jones",
+        "summary": "Monster of 2026: OpenAI Mother Jones",
+        "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BTC1jMnFpVnlfaVBsZEVERGcyeUJHQzZRbGhGOGFvWnFuQ3BaSzBJOVRXUzZDZ0p2LTdoLXlCWnpWZmg0LUN0OXJlM2l3QjZXeEVPYzhoQWlIUDhzMGU4NUdhMW5NamQ4YTd0S1dMbldIbzJRNzE0?oc=5",
+        "source_name": "Mother Jones",
+        "source_url": "https://www.motherjones.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT) - Seeking Alpha",
-        "summary": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT) Seeking Alpha",
-        "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE9DOFA4U2FuWnFtY1lSdGw1YThhMEpCaWV3cktfZUMtNEdKOVdFOHg1RXlOaTAtRkhEMVRhb2t6N0Zscl8xQnR3UVV0bUlmZnZFY2p3Z2RsbWNVTW12dmpWS3dsdXJNTzh0cm16OHNsSXd2cHdGZEhhTE1zWk42Ukx5YzhmT05kWkliQVJ5WUU3RVcxclpZelVyVl9MSlNOWlRBa0lad2k3WDhRQW95X3BzQ2ZsYjBDT2Ztd1p0N29CNlI4?oc=5",
-        "source_name": "Seeking Alpha",
-        "source_url": "https://seekingalpha.com",
+        "date": "2026-12-29",
+        "headline": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street - MarketWatch",
+        "summary": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street MarketWatch",
+        "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVhPTHphWTE4Sm5PSEF3UmZTeTJxdTJlUGdqMXJXZ1JNcGp4TWpCV2VadW9NUlhTMUZUVzJSQkJ5eGhVMjZkVDBnNmpsaW5xTlVGOU9wd3B0T3J1by15Yy1QSlZzTDhWc1NXTlh5dTdialFmQ3pZYWRJZDFrX1BDb1hCZjZiMjIyLTJBb1d2eF8tc0dvT1JTMmRHWHhHcWlpRWpkaUtUUDJJYml1N2ljMUFxZE1iaFZGenoxTzFB?oc=5",
+        "source_name": "MarketWatch",
+        "source_url": "https://www.marketwatch.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "OpenAI made an official plugin for Claude Code, it's very weirdly useful - MakeUseOf",
-        "summary": "OpenAI made an official plugin for Claude Code, it's very weirdly useful MakeUseOf",
-        "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0JFMHFLV2hFd1A1S3pQZWtCTm9kb3hob29vT2lWOHpMRFBLQ281ZkJZbWt0SjFHRXhGWXlvZ1JUT2dNRmYzNFpmNEtaZ25UTktreklXYnFNMGFueGZSNTA4LUZpMF92aXVyVkctUFI1YU5xR0lEeXNpQ3ZGT0ltYnJiWXBVMWczV25nV2lWSlFkXzlhekN4RE1QWHc?oc=5",
-        "source_name": "MakeUseOf",
-        "source_url": "https://www.makeuseof.com",
+        "date": "2026-12-29",
+        "headline": "Former OpenAI and Anthropic Researchers Say Companies Weakened Safety Reviews Before Launches - Law Commentary",
+        "summary": "Former OpenAI and Anthropic Researchers Say Companies Weakened Safety Reviews Before Launches Law Commentary",
+        "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2Rhei1WQnlwdzRLbXV5c1dfVUlJUENhczJJNGoyZHNEYV91OXp1b3RrcS1wYXFpS0FkTDhVQndBcTR3dExDSjFtNXlfZGZkeFlITVlZTTFUWlVsdnk0TnpoeDF4RWhwcTgtaUpfN3YtTjZ1Z1lCZ0J6U3dWNTZGeWx4RGl3WVdwX05NOXpB?oc=5",
+        "source_name": "Law Commentary",
+        "source_url": "https://www.lawcommentary.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Sarah Friar Says a News Report Set Off OpenAI’s $11 Billion Fundraise - Observer",
-        "summary": "Sarah Friar Says a News Report Set Off OpenAI’s $11 Billion Fundraise Observer",
-        "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LYm1OMlY1SFFvX0owMkJPTFRsQ2g3OGpsN0RGNERhV2pYRmlUdE5nQmRPa054ZzNPNy1FMVRZV2g4Nm9wdlMyN1F5WjU5VnZHcFJCZmlRSzJyMGtweFFnMDVWUWx0SzJIVmFRUTAzNWtyc3MyTkNJZUFtdWY?oc=5",
-        "source_name": "Observer",
-        "source_url": "https://observer.com",
+        "date": "2026-12-29",
+        "headline": "Convinced OpenAI will reach IPO, says Antler CEO - CNBC",
+        "summary": "Convinced OpenAI will reach IPO, says Antler CEO CNBC",
+        "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUREWXFvWFhuRXkyYTc4MWF4cXFGUmpyeElpNHR4Z1RjVlR1c2JmYjRuZlZDWEFZVWIyVlBKQjJRUVJFREdTS0Z3cTQ5ZnZnSXNOSkluNVlQOFgxdzRLUU5nRjB4N3psNVNEVTRESXowRjBiMEdxS3huZlZxZGQ2UzVvWFZRN0pMZ3lva2ltVExoRXRq?oc=5",
+        "source_name": "CNBC",
+        "source_url": "https://www.cnbc.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target - Yahoo Finance",
-        "summary": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target Yahoo Finance",
-        "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVlGQkVSTlF6b2RJNU9jdm5ESm5wdm4yN2pBMTc1aTFvSU03T25QeHlocVlkcFMtOFp1R0Z3Tkx4bTV4dFlVSlNvQUJwYy14ZmkzbHdyOWRZaTF6MERKWmNWcDBmNDV2S3FpbmxVV3gzQm5OSUtsT3pHbmh0ZE12ZDRkU0d1U19HeUxXVFZuNjBaZ0pnNUlpTEpLbEM?oc=5",
-        "source_name": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com",
+        "date": "2026-12-29",
+        "headline": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan - SiliconANGLE",
+        "summary": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan SiliconANGLE",
+        "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQk9CTmdtOUlvUjBuRXJlMm5rZGtIeEFjTTdjNGMwa1dUNERCSTJaVE9rcmNYUzhweXdIaklCbHY4S2ptMTlqNjRsUE1WMnBtT3ZaNHo0YWE4OWNUOWFGSGFGenNrVzV1cHRmTDItNGVWWW1jc1c3dnN4Nnk1a3FidklQUjYxWlpGT053ei1VTW5XbTZDYzg1dS1FanlNeGV0dXlqd1VfVmZQRkQ0Vnc?oc=5",
+        "source_name": "SiliconANGLE",
+        "source_url": "https://siliconangle.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "OpenAI Investors See 'Crunch Period' Ahead For Trillion-Dollar IPO Target: Report - Investor's Business Daily",
-        "summary": "OpenAI Investors See 'Crunch Period' Ahead For Trillion-Dollar IPO Target: Report Investor's Business Daily",
-        "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wQ0MwQTI4U1RGNkZZWDNlRHFuY1NqWGk2UmMzeV9kbFZuZVRJRnFqYlBHMXFHUS1rVzZ6MWtZTTV0eEVrYUZqSThxNHNRWkdjc2FUaHNMTTR4SEF0ZS1UUHIxenFneTJscDR2M1ZvNk1wVlc0eDBMOEhMcXJmNU0?oc=5",
-        "source_name": "Investor's Business Daily",
-        "source_url": "https://www.investors.com",
+        "date": "2026-12-29",
+        "headline": "OpenAI Could Own $77 Billion of AMD for Almost Nothing - 24/7 Wall St.",
+        "summary": "OpenAI Could Own $77 Billion of AMD for Almost Nothing 24/7 Wall St.",
+        "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1BKYVRTQlhLSkg4ZEZaTHc2WVJ2YTlnYnQ3UjZOVUpnYVg0VGJlMmcxN3dIbXgxS0JZZDR6MzgzcVdvcEZHeHBwcVVtV3V0T0VNSXMtZHRxYmJnUktGOGs3emZ6ZlVQdUotdDRwVTF2clFLeU42VE5qNFBmMm5CeE01SURzNjRoTGp4Q1liM0hhNENzRnJOZmRfaGtyQQ?oc=5",
+        "source_name": "24/7 Wall St.",
+        "source_url": "https://247wallst.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Who's Going to Pay OpenAI's Bills? - The Motley Fool",
-        "summary": "Who's Going to Pay OpenAI's Bills? The Motley Fool",
-        "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWlCY3Q2NDZyWldHdDkydnZjVDBUSUJwZ3lNdDFaNDhSaG1IYmNuckJpdW5zeGVKeGRET25aOG5LVnNxeXI4eHdrX1BNUFR6SjJyMDJxYUJZRUlXXzZsM3RmN1JoUVZMa3dnUVBaRWZWYTFyNmlRMDJBZE1vTmdfdkxn?oc=5",
-        "source_name": "The Motley Fool",
-        "source_url": "https://www.fool.com",
+        "date": "2026-12-29",
+        "headline": "Instagram's Adam Mosseri expected an OpenAI IPO by the end of 2026 - The Next Web",
+        "summary": "Instagram's Adam Mosseri expected an OpenAI IPO by the end of 2026 The Next Web",
+        "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0ttRENvZFBDcTExbWRXY1VkVkxrNGQzTTlGbE9XUmI4LTg3eU54amZ3Yi1aOEtCQmN4Q0pTeDM1elktQUZEQlE0NWdyRnlsZTEyT0lHcW9nOE5XWXBqenRpSUxKamZPbFFQTEd2bGl6MndZUENWWlV6OENYN3J5UWtQaw?oc=5",
+        "source_name": "The Next Web",
+        "source_url": "https://thenextweb.com",
         "feed": "Google News"
       }
     ],
@@ -454,6 +454,15 @@
     "latest_news": [
       {
         "date": "2026-12-28",
+        "headline": "How AI agent handoff to human works in ElevenAgents",
+        "summary": "Make every AI agent handoff to human simple. Set clear transfer rules, brief your team with warm transfers, and track escalations with ElevenAgents.",
+        "source": "https://elevenlabs.io/blog/ai-human-handoff",
+        "source_name": "ElevenLabs Blog",
+        "source_url": "",
+        "feed": "ElevenLabs Blog"
+      },
+      {
+        "date": "2026-12-28",
         "headline": "ElevenLabs Default Voices End Dec 31: What Replaces Them - Voice Over Herald",
         "summary": "ElevenLabs Default Voices End Dec 31: What Replaces Them Voice Over Herald",
         "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkFpS0lvOVN3Mlh1SnFsN2FlbHhYLUZGZDRlZm1hZnZ3VFZPbGxDQTE3eXNkOWwzMnVleGlxaXNsTWdWbVc1eWlOZmdWcUk5Y2VoWEtHcURsSmNtUmRKektubngxMFdoWG0teUROaGtsVnlUdDhtdXZKeUJBamd5cTd5dklJeVZiRXE4OUktd29FYVRfa1lPNQ?oc=5",
@@ -472,20 +481,20 @@
       },
       {
         "date": "2026-12-26",
-        "headline": "OpenAI Sound vs ElevenLabs vs Stable Audio 3 — 2 of 354 clips passed our timing test - Kingy AI",
-        "summary": "OpenAI Sound vs ElevenLabs vs Stable Audio 3 — 2 of 354 clips passed our timing test Kingy AI",
-        "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVnhwOGt2a1RTc0Nual9iUHRDVWFvdlNmOHRJM0swVlRrajAtb2VuSEdhazUtN3BkMUZ6YUg0cjk5QnlHOFN2ZjVrd2pYZ0VjaG8zSWNzbW9xOHhLckZTYWNGWE5EQ25rUUtKMXVVV1ZUMXBn?oc=5",
-        "source_name": "Kingy AI",
-        "source_url": "https://kingy.ai",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-26",
         "headline": "ElevenLabs Pricing 2026: Plans, Credits, API & Real Cost Per Minute - Fello AI",
         "summary": "ElevenLabs Pricing 2026: Plans, Credits, API & Real Cost Per Minute Fello AI",
         "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZdmJQMkhRajE4OFBmbV9wcFRjaFFYRUtGM0oydVY2X21uS0J1YTlSNUo2dFdabTlsZzZGbWZVdF9tN0hQOUNPVWZOSDBlcTZO?oc=5",
         "source_name": "Fello AI",
         "source_url": "https://felloai.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-26",
+        "headline": "OpenAI Sound vs ElevenLabs vs Stable Audio 3 — 2 of 354 clips passed our timing test - Kingy AI",
+        "summary": "OpenAI Sound vs ElevenLabs vs Stable Audio 3 — 2 of 354 clips passed our timing test Kingy AI",
+        "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVnhwOGt2a1RTc0Nual9iUHRDVWFvdlNmOHRJM0swVlRrajAtb2VuSEdhazUtN3BkMUZ6YUg0cjk5QnlHOFN2ZjVrd2pYZ0VjaG8zSWNzbW9xOHhLckZTYWNGWE5EQ25rUUtKMXVVV1ZUMXBn?oc=5",
+        "source_name": "Kingy AI",
+        "source_url": "https://kingy.ai",
         "feed": "Google News"
       },
       {
@@ -531,15 +540,6 @@
         "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2pnNG4tbEY4ZHZWSW5uZWpreHdfellTbFlHZS1lZ1hGUTYyZ2g2NndCZjdSRWdBV3BIdWhsOVBQMGVOS0V1bVk4T3VtZmt2ODdTNUQ1eGtjVDdyS2RUMXphYWVMeWxNVFJnNHR1TkJsdE1EMXc5WGhKNlhJOEdCMV94d0hoelF1bG5jWFVaRmdVcE5WYXVsZHcyZ3JIcmVYelk4SU1xbTBYRUxDbnR3Z2RUZjFjTzNoSmFqT0xXZm1ob3g0MFA5NEtKM1Z4VHlvVU9nYm5PQjlkTGhQb3FiRdIB5wFBVV95cUxOYTR5NU1iMGxYeEhIV1ZYQ0JGZjI1TzBhNGNObHlyV1NoandWRmVrLW1tZU1QVTNQNkVOMnBkZFhXTTNjMXpSeVB4UUhQZHRfYWI0Mm11Mks0T3dZVGdnMnl1MTVYd3lmQXVxOFdSUkZyMkIzal9kNTN2SXNzWWVJUUkzLTVxTUhGdUFhMG1qMFA1SkpKVEJNWVJyOU5SRk15bGtkNHI2a3RRZzZORlpjVUdNMUJCTURzUHc2a3c5ZXE1OUE1cDBCc1VHdlprcXN5OHo0OFQ4UFZTN1dVcXJ3MHh4dFl2U00?oc=5",
         "source_name": "BusinessLine",
         "source_url": "https://www.thehindubusinessline.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "T-Hub partners with ElevenLabs to support AI startups in Telangana - Telangana Today",
-        "summary": "T-Hub partners with ElevenLabs to support AI startups in Telangana Telangana Today",
-        "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04MjkzYWhBTXdScE55SnFTMzVmTC1ubGFTdTNFeUdlalFUQ0FQNEdqUW0xT2dCbzZVamFBLTNvUDNlU0I4N2s4NDVNR2tWMERPUW5WeE5lUFdIR2xBU0tzLUprd2hJeTM0ajRZTlNEQ1I1dmtweVE?oc=5",
-        "source_name": "Telangana Today",
-        "source_url": "https://telanganatoday.com",
         "feed": "Google News"
       }
     ],
@@ -595,93 +595,93 @@
     },
     "latest_news": [
       {
-        "date": "2026-12-28",
-        "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers - Yahoo Finance",
-        "summary": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers Yahoo Finance",
-        "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEQ4NTJXS0htWkd4QWpjek9Tdkh1SGluU2xZOVBrOGVudUN1VmVXNzhZTGd0MlNkUEt5SURBeDY3eXBmNmU0WGVNVExLRXVtYTYxbnNzdmUtVW83TnVIQ3JwcHZkUFpQRVA3V2ZzUUZaS3FoaGdYazVLOU9ZMnVqdWpDRlRPZVM0WjRUZ1JpYy1HUzJfVHhZRjdSOA?oc=5",
-        "source_name": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com",
+        "date": "2026-12-29",
+        "headline": "xAI Built Codebench v5 After Grok 4.8 Found v4 Too Easy - BASENOR",
+        "summary": "xAI Built Codebench v5 After Grok 4.8 Found v4 Too Easy BASENOR",
+        "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWE3cHZ2RUZoNWNHRXpURjg0eFYxeXgwLW1JeFR6Qmo5RW95OGFNXzlEVFZfTUdLODZGOGFNbV8zUXo5OEJDelo1bUdFQ2lOQ0V6b2NRVlBlbXVBbVA0QVdQbWNWemlidlJtYzFuaGpmSVFSd2g1Z3VtTGVnTEJubzlXMTVObFVxTEFybTlpYUJraFBE?oc=5",
+        "source_name": "BASENOR",
+        "source_url": "https://www.basenor.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "SpaceX Q3 Revenue Hits $14.6B as xAI, Cursor Reshape It - shattered.io",
+        "summary": "SpaceX Q3 Revenue Hits $14.6B as xAI, Cursor Reshape It shattered.io",
+        "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmxadTRRSVFkUjY4OVZBeVNmRjE1bC15OFhlT2xnQURSRm8wMkN5YzhGYzNyZDlVaF9lWVBRdzc2Qnd0OXE3WXRXRGlaWWNEZVRCTkF1MnpCMWxNRXJNbVRwQlA5a1c3TlliaWlBeEhKV21sWUdDNTF6SUpQeGxwREZscnRGVnY2SVVuN3BkSEd3UElLaWpz?oc=5",
+        "source_name": "shattered.io",
+        "source_url": "https://shattered.io",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "XAI Floating Rate VP Flynn Receives 816 Shares as Award - StockTitan",
+        "summary": "XAI Floating Rate VP Flynn Receives 816 Shares as Award StockTitan",
+        "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazhBcGtQV01ObmVnMy1YQ3U1XzVXeFZoanNuTkdlY01fNU9rZjlDSENkWkdMdUc0em5VaGhLblhrWUJTZ1cyRm13LThQNkZuc2JPLUNKZ3Vlc3RWTVlTdzdiWV9wdzJ6N3VIU1hjZEdmZ2F5OUhZLU5NYXByUThaQVZrYXBHekhfeEswZkRWajR5NUVmbjJ3bU13STZXc09uVUl0NTlFWWZrbS1sbnRNX1lFNnhDcUNRdDJtLVozS0JxQ0dyOWJFaElkaw?oc=5",
+        "source_name": "StockTitan",
+        "source_url": "https://www.stocktitan.net",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Form 4 XAI Octagon Floating Rate & Alternative Income Term Trust: Kimberly Ann Flynn (Vice President) For: 23 December - Investing.com Canada",
+        "summary": "Form 4 XAI Octagon Floating Rate & Alternative Income Term Trust: Kimberly Ann Flynn (Vice President) For: 23 December Investing.com Canada",
+        "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMjlZOWxvT2RpTmNqemI2a0hJS1V4bk16cWRfX2VoYmFSclZJcU5OYUdzZzhjVUVlSVZJSTBMaTNRNldETlpPa3N2R2xKRERWaG84el9vc2ltWElneGFqRjhkQkpEU19DRUdvOFV1ZHVXZHpFMXZCdjY3YXZyMGlNRXVpSzFTRDQ2c0I0eXZUc0hXalI1S2FqODI2WGhKNngwQUNWeUhoVkJzdUpoOVNJUE0zN0g4dXVhZmU3dWd0R3l6OTk1NGtFallvSER6Y1JqejYta1FOT3FNemJXdG5lbGMtVlA5RVo4WkpScDVmSGE1SlhGdGZ2R211Zzk2eFBhOGlFZA?oc=5",
+        "source_name": "Investing.com Canada",
+        "source_url": "https://ca.investing.com",
         "feed": "Google News"
       },
       {
         "date": "2026-12-28",
-        "headline": "Tag Archives: SpaceXAI and Memphis Schools - Tennessee Education Report",
-        "summary": "Tag Archives: SpaceXAI and Memphis Schools Tennessee Education Report",
-        "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MT2pzVmVQNjFBMmg2aW1vQko5eUNNMDBJTTQyU1lIbExFNkFuNGpCTXBKcmFyWHlrWG1YYUJpZmZFSzFNODh2LXRSUEluYTRDZVJYY013RkJnUGI3Z0czRF9UUkFjMk0?oc=5",
-        "source_name": "Tennessee Education Report",
-        "source_url": "https://tnedreport.com",
+        "headline": "Oxtak Watch runs xAI's Grok Bot AI chatbot in a 4G LTE smartwatch - Notebookcheck",
+        "summary": "Oxtak Watch runs xAI's Grok Bot AI chatbot in a 4G LTE smartwatch Notebookcheck",
+        "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdldWeDZuaWZyQWdySE1hVW5CRDdfaWI4UTN6ejhjMUVjRFNkSGlqeVlaRmN4VVdIYVV3MXRHNFJGd0RxQjhUc1dKcjgyT3l2TlZ3RmVWbEo2N1JrdUNOeUJjaU55a0ZaSFAtRVBGUmtkUWJSX3UtZWxpUWhxN0xCRk14MUVWU2E2allTSDJOeEFZZE8wUEQwcEdLX1RQRXVYQkNaTG1vcVAzUkVqV2s0?oc=5",
+        "source_name": "Notebookcheck",
+        "source_url": "https://www.notebookcheck.net",
         "feed": "Google News"
       },
       {
         "date": "2026-12-28",
-        "headline": "Nvidia Plans Frontier AI Models As SpaceX Emerges As Rival - Dataconomy",
-        "summary": "Nvidia Plans Frontier AI Models As SpaceX Emerges As Rival Dataconomy",
-        "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRC1DVGVMM1RYYkZBTUZuWlZlejdQMmlFMzFLTHg2R1k4eE9vOGV3bjlZcXBMcTFzWk9hQWJPbmg3cEliaHBWS0hDblFMd29rVHJuUWwyUzBZSzU1cVdFVVBOUHg2ZGlaUnhMcGFaZ3FObGlEdmJBRkdwUDhJSWZWZ01fMmVGZkJ0ak1uVkQ4WGQzVGx1V0gwbA?oc=5",
-        "source_name": "Dataconomy",
-        "source_url": "https://dataconomy.com",
+        "headline": "Global merger value tops $5.1 trillion in 2026, AI deals lead - qz.com",
+        "summary": "Global merger value tops $5.1 trillion in 2026, AI deals lead qz.com",
+        "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS05vU2Z0VC1ZcUxnUHFfYjZWZ3RyY1ROdU1ITUhodmZ3SUVDLTcwS1ZhcW4wUzIwX3NkMEJsLXJ5aXhRakloT0JhZ3BYQkdULUlBTzlvVENLajROQXJoX2UyQTdjb0NoLWQyRlp2X1NlQUtDSnhjNmVaRTIyNlhNYlBQbXFJTTFDakR5anhRUG9ZZWx1QmtJTXNuWnRQNHY2RU5ocE5Id285TW00OW8taktuenpEQkt5ZWdNQVI3M0FNUjdRblhhaWFfelVZcHI1ckM4?oc=5",
+        "source_name": "qz.com",
+        "source_url": "https://qz.com",
         "feed": "Google News"
       },
       {
         "date": "2026-12-28",
-        "headline": "Tansu Yegen: Elon Musk says xAI prioritizes real-world usefulness over Grok 4.8 benchmark scores - Traders Union",
-        "summary": "Tansu Yegen: Elon Musk says xAI prioritizes real-world usefulness over Grok 4.8 benchmark scores Traders Union",
-        "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0R1UDM5a2IwZlBlc0c1SnF5SVVKdjZpQzNVd2Nhd214WTkzMTlNbm9kRVZqcVA5aS0teXZvcXVfLXlfOEs3ek5TX2tva1JfLWwzeWxUamNsUmhCazhKOTdRTFhTUC1HamdOTG1Rb1NLeUVVX3JOUWJhYllDMml5M3pzYXJ3TnlOa3dSbFFqVDhDaTNLSHo0NmR3?oc=5",
-        "source_name": "Traders Union",
-        "source_url": "https://tradersunion.com",
+        "headline": "What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders - Simply Wall St",
+        "summary": "What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders Simply Wall St",
+        "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3VkeWFvZklNaGY4QkgwQjlDcXhCS296NmlvUENDOTcxcWlsTGREYmtqRzRSY2NKaTJ0eDExZExrZHpIdllwTUpKMm43SnItZ2VrYlFGZk1GRHROdDItRmVMT3hYUXVRS01ESGRIWG1OWDdrQ0JfNFZfLUhpQ0dYRG5GdnJQSmNUazBDeW9OWURnSmt1MG51RHhlUnlncHBZSnVjWjZULVRxQk02OEIyTXhWbWVBanVEQnRLUmtwcnVpa2poWG43Zk1kQTllQ1dQUHA5d3QyRG9CNTdQVzBnYkQtNVhOSlhaeHRj0gHwAUFVX3lxTE93QXctSi1KbjlYZXRHNmlIeUtRbkctd1E1TWVCNG9tV0xFTkRFODhLdGpNYmljS2VCXzlicXlwa05NdWZXYlpuSFAzc0FWZ3I0QkdJVFRjSW8wT3JzMkVVN3VoZHA4TWxJc2NBaFJaX3FjSzVVZ0d5TjdIQkRxdkJmQ2x4QVRHbkdvMXZqMXhXM3lHaVI5RnZ0Wjc1amdKNkFMajhQbXJLdkN2ZkdPWExpdDgxVXFZTTdsOWF6Nk1yZ0stamdIanlnaUY0UjBueXZmaE1jamdubGJ0VHBSRHlrdmQydjhibUtYNDVEZXE4WQ?oc=5",
+        "source_name": "Simply Wall St",
+        "source_url": "https://simplywall.st",
         "feed": "Google News"
       },
       {
         "date": "2026-12-28",
-        "headline": "Jensen Huang Bets on Frontier AI Models, Putting NVIDIA on Collision Course With SpaceX Over Possible $250B Spend - International Business Times UK",
-        "summary": "Jensen Huang Bets on Frontier AI Models, Putting NVIDIA on Collision Course With SpaceX Over Possible $250B Spend International Business Times UK",
-        "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HOHNXM3Iwa1JfVlpUSUtKVF94cWtjZkFocThTZnA2Wk1jSU1pRFYwQ1B0QTFuejcxYncxSW1odWJVRGlFRzFmdFBYdGpxUlVTRXpXSHZVdDQ3eDJKT0xwZVMtRThpRWgtQXRxTU5DYVZFLVUyV1NuTUozQ1EtYVU?oc=5",
-        "source_name": "International Business Times UK",
-        "source_url": "https://www.ibtimes.co.uk",
+        "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers - Stocktwits",
+        "summary": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers Stocktwits",
+        "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmxQT3pyQ1ZKNUxkNnZwemxTMERvbkVrX09fQnRBYnY2eElDZ2J0NXlObElsLWxvOEdsYWZBTU53VkdyLTlhcHI0YlNQQ1pTMWxzaDFEM3gydWRfbjBmUkFHeXRPa0ItSmlOMlZSSFVyMmRaejRGcWJPUVZhVm5DR3lqU1UwTEUyM3hBXzVSUGZxbWpGU0tjUGlGR3lXY2lOdHNFaWIyOGFSa1A3QmZXZ0pURWJqYmtmS2JZekdHR3ZoZw?oc=5",
+        "source_name": "Stocktwits",
+        "source_url": "https://stocktwits.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-27",
-        "headline": "Elon Musk Says He Founded OpenAI As A 'Side Hustle' — What’s The Larry Page Connection? - TradingView",
-        "summary": "Elon Musk Says He Founded OpenAI As A 'Side Hustle' — What’s The Larry Page Connection? TradingView",
-        "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmxDRE9IakRDZW5Da2VxQi1GalFUQjVjQ08zY1pYVWZIVmlWei0teTQ5c1EwME5YNDFqTnkwUmxTWFVTTGQxb01ZdmE0d1FqUm14OG5BbV80NnBEUW5ZUU96ZjVSS2dqV1g1UTFSd0lHOFYzNU5GWUdZNjB2ejIzUkw0bEpfWHo5U3NjTER0aEFUZDBZQXlrTkNlZDY0TFRNbnpDRWR5Q0NxcTlXaGJLUzhhQklQZGN6OXI4NDFiYU11bnBSQkJoM3AtUWxtWjdwRUtXZmVBRlhuRjQ?oc=5",
-        "source_name": "TradingView",
-        "source_url": "https://www.tradingview.com",
+        "date": "2026-12-28",
+        "headline": "Grok 4.8 release expected on December 29 but not confirmed - Pasquale Pillitteri",
+        "summary": "Grok 4.8 release expected on December 29 but not confirmed Pasquale Pillitteri",
+        "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGRNLWY0UmZHblVRWEdCUU5mcHctQzZrcHQ4Y2tseWRfOW9QSUg1ZUpIZzBkQzNuaUJySW5OdmJfZ3pxTFFoMjhHVUhtMHJIQUlwZnhUZEtSQ0JBZDFpU2RRQVhPSUpKY0swcmNacGk5X1ZydTBwem5KUjhmdGVHQ0V6ZVpHT01qNm82b2pmTTNLSVAtcmFxRWZR?oc=5",
+        "source_name": "Pasquale Pillitteri",
+        "source_url": "https://pasqualepillitteri.it",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-27",
-        "headline": "Elon Musk says Grok 4.8 outperforms Google’s Gemini Neon on several benchmarks - Crypto Briefing",
-        "summary": "Elon Musk says Grok 4.8 outperforms Google’s Gemini Neon on several benchmarks Crypto Briefing",
-        "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya0cza1Q0SGZ3eXZJajVBM2FIbmduRVhONDZJaE1iTUxaUHJFeFgwVnJQYWtVZUp6VjNnM1ZyQnBJby13T0tKS3dmLUI1bFl1dFA5eXgwdUlZQkg3YXkzSS02YUwteS01SFBj?oc=5",
-        "source_name": "Crypto Briefing",
-        "source_url": "https://cryptobriefing.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Musk: Grok may need 3.6T model to match Gemini - Breakingthenews.net",
-        "summary": "Musk: Grok may need 3.6T model to match Gemini Breakingthenews.net",
-        "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2QxN00yVE1WekNvN2kzWGVESENKTXo4LTliUDlBVjdoYmExeFRCLUNhanU2WnBWTmdDSWJrXzA3bWVMN3ExOTdMWlFZTEZZMjQtcW9MWnNBTVE2Mm5fTmkwaGxTNkpJM1FqejBQVVBIcUM5VDJiMFdvSHo5WFJJckhBei1pR09DSW1iOEZzZjBWWHdyWFE?oc=5",
-        "source_name": "Breakingthenews.net",
-        "source_url": "https://breakingthenews.net",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Elon Musk Says Grok 4.8 Will Use a 1.8-Trillion-Parameter Looped Architecture · The Tech News - Howl.link",
-        "summary": "Elon Musk Says Grok 4.8 Will Use a 1.8-Trillion-Parameter Looped Architecture · The Tech News Howl.link",
-        "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jWi1KREQzQ2p2b1BUWXp4NTBEYm1WS3YteW90R092R3owUUZCSWdwNUpDVGFJZk1SeTE0?oc=5",
-        "source_name": "Howl.link",
-        "source_url": "https://t.co",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-26",
-        "headline": "AI Billionaires 2026: Elon Musk Gains $321 Billion, Larry Ellison Loses $87 Billion - BigGo Finance",
-        "summary": "AI Billionaires 2026: Elon Musk Gains $321 Billion, Larry Ellison Loses $87 Billion BigGo Finance",
-        "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81NWViQ0lUSzJ6b1pLc3N4eVNNdklUTUhvZkhJaUd6c0wtNDhLVlFNSGF6SmJmUVJUalR3T1dDcHlJZjFNZFYwdzMyWENOOXplLVZ0X2p4Nld0ZzdpWDlrNUloeEVnUDFCN1N5U3lvWEdXcEkyOFE?oc=5",
-        "source_name": "BigGo Finance",
-        "source_url": "https://finance.biggo.com",
+        "date": "2026-12-28",
+        "headline": "Oxtak Watch runs xAI's Grok Bot on 4G LTE without a paired phone - news.lavx.hu",
+        "summary": "Oxtak Watch runs xAI's Grok Bot on 4G LTE without a paired phone news.lavx.hu",
+        "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGN0YllWNFAybmxUTUFjNE9UUUdiYzRCUldpTk1mZ2liQ3JQd1BDb2JiTl9sSks3UDZVeFdmdjFUNDBwdjFmb2pZV3ZyWVR6ZmktUC1tczFrdDJlVG9mbGJCbUdERktmRHNfbzc2Q3FOOE9QUmY0Y0dDUE5mZVFMSGUzY1lReXVJVXFDb29ucnV1OFZsZ1o1bQ?oc=5",
+        "source_name": "news.lavx.hu",
+        "source_url": "https://news.lavx.hu",
         "feed": "Google News"
       }
     ],
@@ -735,6 +735,15 @@
       "source_note": "Multiple rounds in 2024-2025; valuation grew rapidly. Source: Reuters, August 2025."
     },
     "latest_news": [
+      {
+        "date": "2026-12-28",
+        "headline": "MiniMax M4 AgentX Preview: 136 tok/s at 960 Sessions - OrcaRouter",
+        "summary": "MiniMax M4 AgentX Preview: 136 tok/s at 960 Sessions OrcaRouter",
+        "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53eUd0UDRoVEtxLUl6d2hyZVlRYzVleEoyaXNJRHhmdWxfTnNxaHRBUE5ZcVlyUEY5aUtkakE1YnlEdFE2WHNqQzlUM2VHYjdoMU5xaE9rckF1OFM3Z2lfcVlIQ2l6Vi1DVXBMbXN3?oc=5",
+        "source_name": "OrcaRouter",
+        "source_url": "https://www.orcarouter.ai",
+        "feed": "Google News"
+      },
       {
         "date": "2026-12-27",
         "headline": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs - Tom's Hardware",
@@ -815,15 +824,6 @@
         "source_name": "Dealroom",
         "source_url": "https://app.dealroom.co",
         "feed": "Google News"
-      },
-      {
-        "date": "2026-12-17",
-        "headline": "MiniMax M4 vs Nex-N2.6: Open Weights or Independent Scores - OrcaRouter",
-        "summary": "MiniMax M4 vs Nex-N2.6: Open Weights or Independent Scores OrcaRouter",
-        "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54eS0tTzhRdFg0Zk9EeFdvTGRtaE9iNmc0NFF1Q1FlZE1OMUFBcXg0THl3TmcwV1pNWVA4b1hKb0VlWmd6amxxRE9wTUQ1dGxWV0V1OVpaSkRuRS0yRVNUSGQxRQ?oc=5",
-        "source_name": "OrcaRouter",
-        "source_url": "https://www.orcarouter.ai",
-        "feed": "Google News"
       }
     ],
     "sources": [
@@ -867,6 +867,15 @@
       "source_note": "Series D in progress (Fintech Weekly, Apr 2026). Total raised to date ~$636M including Series C of $155M (Aug 2024). Source: AI21, Reuters, Fintech Weekly."
     },
     "latest_news": [
+      {
+        "date": "2026-12-29",
+        "headline": "AI21 Targets Reward Hacks Before Reinforcement Learning - The Defiant",
+        "summary": "AI21 Targets Reward Hacks Before Reinforcement Learning The Defiant",
+        "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbjJQV2tvUGNtTDR6VW5NOUJlbmMtblYzWm5naUluRFNqYmplU3VrSDZ2RXg4LTZrVWU2SlIyTDQ5aDRfTEczdVNkQkM3WXM2XzlFSTYwbWcyaTJ3a3lqblN4c3dGTXlSWi1xdmxyX0lLLUh6Y0pMSVFabzJ6ZFg5aTAtYnlScDlqYWsyUEJUZFVHd28?oc=5",
+        "source_name": "The Defiant",
+        "source_url": "https://thedefiant.io",
+        "feed": "Google News"
+      },
       {
         "date": "2026-12-17",
         "headline": "AI21 Labs - 2026 Funding Rounds & List of Investors - Tracxn",
@@ -946,15 +955,6 @@
         "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVFRwYmpsaVNRN0xNbWR0NlF6bi1lQ3JZakJ5UldsQVU1eFNzTERvUXl6cXU2US1EMzNXVHZGb1B5cTdnbDdaellUVXNhTTJ1TF9zdlFjWExZRzYyMHd5SkFBcThnTHBRNGtIWjNLR1FrZVNpVzkwdE1VamJYRmdlNnJ1SXVqbU5pMmxnTWtNQ2ZUNWVVYm1WWG9wTVk1Tzdwa24yYm1lbDl2aG8zaFpDZzRETUV3dw?oc=5",
         "source_name": "Superpower Daily",
         "source_url": "https://superpowerdaily.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-10-28",
-        "headline": "AI21 Labs releases LIFT-Bench to evaluate instruction following - Foro3D",
-        "summary": "AI21 Labs releases LIFT-Bench to evaluate instruction following Foro3D",
-        "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXlBLVJvS2VTa1g0ejh0Umk1c1ZGTEY3WEt2LTNGNWpucEpzQWNzYmcyWDdDWW1uUmptTU9vMEFxYklLbkYwaVFTR09WeDNtdDBDNDI2UFh3WUtpZ3ZzRDg5dUVrMUxiNll5UWp1WThKSmZMVXhDaElxaHVHTElod01rMkVUdDJRWGVrVlM0bXRybXNzLU54UEEzeERmRHpKQTlMYm8tODZuczV5X0NF?oc=5",
-        "source_name": "Foro3D",
-        "source_url": "https://foro3d.com",
         "feed": "Google News"
       }
     ],
@@ -1143,6 +1143,15 @@
     },
     "latest_news": [
       {
+        "date": "2026-12-29",
+        "headline": "AvePoint (AVPT) general counsel Brown sold 35,000 shares for $666K at $19.04 under a 10b5-1 plan - Quantisnow",
+        "summary": "AvePoint (AVPT) general counsel Brown sold 35,000 shares for $666K at $19.04 under a 10b5-1 plan Quantisnow",
+        "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjc4bWRfT1lxUGFJUm8yblQ2ODRwWlFJWnNfVUpsRUM2LW45enRMQUtWRlBreDN3M0JfQ2YzVUdSMFpVMWtnQzVTYlhLMFZabllRSHlKV2RkYTBUYWVybGlLdmJ3dHJ1ZWZKX0p0N0tiRUdZRXJRczhicTc4VGdoVVo0d1VYTzRYRmpfS3EyVURMbHh1VmxDeUZYeUdEV1JPWkk2R0V3?oc=5",
+        "source_name": "Quantisnow",
+        "source_url": "https://www.quantisnow.com",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-28",
         "headline": "AvePoint Can Find Your AI Agents, Getting Paid For Them Is The Hard Part - Seeking Alpha",
         "summary": "AvePoint Can Find Your AI Agents, Getting Paid For Them Is The Hard Part Seeking Alpha",
@@ -1152,30 +1161,30 @@
         "feed": "Google News"
       },
       {
+        "date": "2026-12-28",
+        "headline": "AvePoint Chief Legal Officer Brown Reports Trust Sale - StockTitan",
+        "summary": "AvePoint Chief Legal Officer Brown Reports Trust Sale StockTitan",
+        "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNi15VDdOX1VCQ1NvcXRBZFlDcW42OFJrYWVwMFJHNVpLYUQ0ZC1EWGlibGI3M2M1RjVBMTJNal9xNk12V2NkZFZvcDFRcXJQeWttMk95dlhlUkpUdG55WkNMRm1JSTZldHplRlh1NWdvUTdoVGxFOHlkZ0lob1otN3RjZTJhaHRNaEdGeU9lZGJpWXNGdHo1WlE3dEdGWXJ1R2ZIMEU1YmZ2dmM?oc=5",
+        "source_name": "StockTitan",
+        "source_url": "https://www.stocktitan.net",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "AvePoint CLO Brown Sells 35,000 Shares on Dec 23 - kalkine.com",
+        "summary": "AvePoint CLO Brown Sells 35,000 Shares on Dec 23 kalkine.com",
+        "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcUVubHVRTXpVaXBFUXpNTU04bGtEeHB3YVA3Qzd4NnRZTWxFR1NiSURSbmk0SGgxcDI3WHFQTDBkMnliT25vNEgwUGdLX042V21pU0RJYURzcXdmeXJuTW1SNXJRVDNzTW1GN3ZFSGJKcS1RRFlFZlFsWnFYZTVQV0VWMS0wVmFNX1k1bUpiZw?oc=5",
+        "source_name": "kalkine.com",
+        "source_url": "https://kalkine.com",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-27",
         "headline": "AvePoint, Inc. (AVPT) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
         "summary": "AvePoint, Inc. (AVPT) Options Chain - Yahoo Finance Yahoo! Finance Canada",
         "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGVYYV9STlBnZXVLcmREYjYyeU1JTXYtMXoxR2hNZ01ZenkzTXF4N1ZnaGZpbHVZOGdkZXpETHdSM0l5NTlIZ28xZ3RHZG9ETUZ1V28xcUJRZ3NQemkxWFRxRUswSl91S25BaXRUdmIwQVBNU1B1aThBdEx3ZTdTRmhYekRJZDZKaWlKWmNPVERWZw?oc=5",
         "source_name": "Yahoo! Finance Canada",
         "source_url": "https://ca.finance.yahoo.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "AvePoint, Inc. (AVPT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "summary": "AvePoint, Inc. (AVPT) Stock Price, News, Quote & History Yahoo! Finance Canada",
-        "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CdEZLeUV3ekxGUXZUOGtKeFVjQUtVc3lUVmJpTVA0aEF6ajFFblhxQ2pfNjMxZ0Q3aVppc2pod0h4OEJmZ2ZrMHNzeUdaRzRrT3c?oc=5",
-        "source_name": "Yahoo! Finance Canada",
-        "source_url": "https://ca.finance.yahoo.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "AvePoint (AVPT) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
-        "summary": "AvePoint (AVPT) Stock Forecast & Price Prediction 2026–2030 CoinCodex",
-        "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FSjg2TnJUSFQwcTdIdGZBYTd5RWk4TmtCRXlyemV0bW5CSWZnRTZlcVVmWjdpRjVBNzhBS0pSUnV1dG5HRkhlN2NTdUZtSU1xbEVWSndyRTBweWp5cDE4?oc=5",
-        "source_name": "CoinCodex",
-        "source_url": "https://coincodex.com",
         "feed": "Google News"
       },
       {
@@ -1216,20 +1225,11 @@
       },
       {
         "date": "2026-12-24",
-        "headline": "AvePoint, Inc. (AVP.SI) stock price, news, quote and history - Yahoo Finance Singapore",
-        "summary": "AvePoint, Inc. (AVP.SI) stock price, news, quote and history Yahoo Finance Singapore",
-        "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qY3JwZUdVT2kyTHpCT2QwUGxCMWIwQWtPWUYxZmRXZEFseWVMdS1FV25vVU9uazNGejZMZHRiSU9MRjZfUTFScUJ2TWQ1SjlQRDFsZg?oc=5",
-        "source_name": "Yahoo Finance Singapore",
-        "source_url": "https://sg.finance.yahoo.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "AvePoint, Inc. Market Cap – NASDAQ:AVPT - TradingView",
-        "summary": "AvePoint, Inc. Market Cap – NASDAQ:AVPT TradingView",
-        "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pM3BSdWtSMWJwaGphcDI2VXVQczU2dDNpc0N6eWV3akRxeW91VVFfZ1J2TVhIVl9EeklMdXlNdW1JWXFPZVJHQnlUQ0wyZW5xVDItOWs5RGQyWERza0JKc1VRSlQ4NXVTWUJORmhuWmQzX1BHcTBmWXhn?oc=5",
-        "source_name": "TradingView",
-        "source_url": "https://www.tradingview.com",
+        "headline": "AvePoint, Inc. (AVPT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "summary": "AvePoint, Inc. (AVPT) Stock Price, News, Quote & History Yahoo! Finance Canada",
+        "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CdEZLeUV3ekxGUXZUOGtKeFVjQUtVc3lUVmJpTVA0aEF6ajFFblhxQ2pfNjMxZ0Q3aVppc2pod0h4OEJmZ2ZrMHNzeUdaRzRrT3c?oc=5",
+        "source_name": "Yahoo! Finance Canada",
+        "source_url": "https://ca.finance.yahoo.com",
         "feed": "Google News"
       }
     ],
@@ -1938,12 +1938,21 @@
     },
     "latest_news": [
       {
-        "date": "2026-12-28",
-        "headline": "Cohere Transcribe 2 vs 2.0 Nano: 2.29% vs 2.80% AA-WER - OrcaRouter",
-        "summary": "Cohere Transcribe 2 vs 2.0 Nano: 2.29% vs 2.80% AA-WER OrcaRouter",
-        "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXA4R2R1MHNoeWR3bFRpSUZYaVBGVGJPVUl1eTd4NEEwY01lYms0LUVfT291OS1iZ18ycTN2NURYeWgwVXBpUU5qNWNBaGQtVGlWcEwzZ2JlZHl0bTEyNTlVd2ppVGUzLXNmMTVnR0NOdkhUaXJyRUJvRzZlYlFjRkozSXd5Vzg?oc=5",
-        "source_name": "OrcaRouter",
-        "source_url": "https://www.orcarouter.ai",
+        "date": "2026-12-29",
+        "headline": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional - shattered.io",
+        "summary": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional shattered.io",
+        "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeS1UUWxpbGRuUkNaZWs1STIxbTAtRkMtRGRtWWszRjFrSXB0M2ZDdlE3QzZmUHBWUTJyZmt5WjVNdjBWTm1IY2ZmRnVXSDQxMWRScDVJVlNBZG0yM0tEMWtkbEJKRVplNGFwUVV1M3c3RUJqR0c1Mmpaa0NFbk95OC1VMzBSUWdSOTgwRms3SzFrX1FJSWJ3?oc=5",
+        "source_name": "shattered.io",
+        "source_url": "https://shattered.io",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "HOW Is HIVE Digital (TSX:HIVE) Using GPU-Backed Debt to Pay for Its Cohere AI Cluster? - kalkine.ca",
+        "summary": "HOW Is HIVE Digital (TSX:HIVE) Using GPU-Backed Debt to Pay for Its Cohere AI Cluster? kalkine.ca",
+        "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFctdmJDWm5NN2pxUnNGWnZ4Yk5aclBQZGtQQUNiM3hwaHEyeFlpYk15NXktVWtCcUU1R2NoN2FibGNZZ1l5bzJUVEw0TV9tclBlZTg1ajVJLXlnLXpuM1FRU1NQdk93U3BFUnh2VGdvS3k5UWxua0FRNGU3b04tLUhjQ2ZrLTIxRm45NHEtZkxIaS1xLS1sbEYyQkpQckZva3hZNWJOUFJKaDFPTFpyNXI4d1RoWG9v?oc=5",
+        "source_name": "kalkine.ca",
+        "source_url": "https://kalkine.ca",
         "feed": "Google News"
       },
       {
@@ -1956,12 +1965,48 @@
         "feed": "Google News"
       },
       {
+        "date": "2026-12-28",
+        "headline": "Cohere Transcribe 2 Ranks Second Among Open Models - remio",
+        "summary": "Cohere Transcribe 2 Ranks Second Among Open Models remio",
+        "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdGYwdUM5R3ZUaUE1QS12anBiVGpEV2tYMDZRNldFRWE0X3RHTEg1WEtUeG5zbExNclRjQXBTNkdhWi1rek5KSVN1eGdzcmxSWWVTMXEzVHA2R2VGaWJQbEM5ZEVWOWNfalNvN3pIYUJjU1hEVFlQWk5hTjVqXzV5UWRYNTN2ekE?oc=5",
+        "source_name": "remio",
+        "source_url": "https://www.remio.ai",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Cohere Transcribe 2 vs 2.0 Nano: 2,29% vs 2,80% AA-WER - OrcaRouter",
+        "summary": "Cohere Transcribe 2 vs 2.0 Nano: 2,29% vs 2,80% AA-WER OrcaRouter",
+        "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVjNDUWQ4cUZwQWRoVlhLSzM0b016RzFJOEN1bmdpRUxhanVqUDBTRmxiYXB0dE8wcUFaU01KckpQYjdGODhnVFRfQXFaYXJwYnppV0F5X1ZPbEZvVGdEUkhWcVEyZTE3WjNTbDd5YVhhUFlWamxZR3dsb1F3TnFGY0N3bTNXLUlnN0Fv?oc=5",
+        "source_name": "OrcaRouter",
+        "source_url": "https://www.orcarouter.ai",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-27",
+        "headline": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags - CTV News",
+        "summary": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags CTV News",
+        "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHVoQkhXUklqT1ZDNXFVb0VhZzJLSUs5NThhZndRbzhOS3FRSGxKUkE1MU56cmJqOWFvY2d1VVJCTG5CdXJHeFgzdm1ZYXdCMmNQTDRDU0lCRE91cW5mT1NqcW9LLTNOXzVGbDRuQjVTdXRQbzFEMkRHdDJRT3dPMGJXcWt3S25iV1pGQWJ6aXloSTlLajZLS21DWlkwVU1NSkFOSzV2TEpEUFRw?oc=5",
+        "source_name": "CTV News",
+        "source_url": "https://www.ctvnews.ca",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-27",
         "headline": "Feds’ bet on AI company Cohere raises red flags among some critics - Global News",
         "summary": "Feds’ bet on AI company Cohere raises red flags among some critics Global News",
         "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tZUtMVG1YakNlUnJaQWp0MHdJZEtHN3Z6WmRoZmNqbnkwdF9XcE1SMkhXSmZNeS0tMlBzbHZFY29nWks2MHYwbFIwZkZEcTlnaGRycFd3YlRHREdBRWdNU2VvRXlxSU42cnpidDJxTDVWQ0p6V1RCYzlB?oc=5",
         "source_name": "Global News",
         "source_url": "https://globalnews.ca",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-27",
+        "headline": "Cohere Transcribe 2.0: 37 Apps and Still No Price List - OrcaRouter",
+        "summary": "Cohere Transcribe 2.0: 37 Apps and Still No Price List OrcaRouter",
+        "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ieTlIOEVOek5RVXFBSUlTakZOc1FkY0NJai05aTJDTzlUNW9paEVsWENoNjZNQVNBczJOemNRVURNdDlaRjhKb2lNS0h5MXFOWGhzYnoxZUM4SVZBX3E0RHUzNUNGZkdnYmZmUzVRNWpYVkk?oc=5",
+        "source_name": "OrcaRouter",
+        "source_url": "https://www.orcarouter.ai",
         "feed": "Google News"
       },
       {
@@ -1980,51 +2025,6 @@
         "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JbDRTVWttUXdVNUpGXzRfZGdodXpfQXlQNmFkLVNrNzlqVTBIcnNsRTMxNFhpWTdGVXpWNFBCVy1ncTliQnduTDgzTFFwUW1kMHQ3cktGVWVqbzlaSGlOR3h4alIzMG5ORGtaUFhCdktjaVdDdmVXLVFB?oc=5",
         "source_name": "Crypto Briefing",
         "source_url": "https://cryptobriefing.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Cohere Transcribe 2.0: 37 Apps and Still No Price List - OrcaRouter",
-        "summary": "Cohere Transcribe 2.0: 37 Apps and Still No Price List OrcaRouter",
-        "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ieTlIOEVOek5RVXFBSUlTakZOc1FkY0NJai05aTJDTzlUNW9paEVsWENoNjZNQVNBczJOemNRVURNdDlaRjhKb2lNS0h5MXFOWGhzYnoxZUM4SVZBX3E0RHUzNUNGZkdnYmZmUzVRNWpYVkk?oc=5",
-        "source_name": "OrcaRouter",
-        "source_url": "https://www.orcarouter.ai",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Cohere Transcribe 2.0 vs Granite Speech 5.0 470M TurboCTC: 4× the Size - OrcaRouter",
-        "summary": "Cohere Transcribe 2.0 vs Granite Speech 5.0 470M TurboCTC: 4× the Size OrcaRouter",
-        "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUlMNFFfSTlOazBJSWYwc0RCYUh6ZUZxQWJjdGl6WDhURnItb2JiLXRsMmVoS1FjRHloenhQc0Q0WHF3YWhPdFBTa3Bzc0x0Wkg5aEhTd3Y4dnlnWkhwZHBwbVEtbG5Rakl1MGZZZzZpS212UXNwdVlFeG1qd0k2eWFwOEtDRlRnZ3NjbkFfV1Rhdw?oc=5",
-        "source_name": "OrcaRouter",
-        "source_url": "https://www.orcarouter.ai",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Cohere Transcribe 2.0 vs Voxtral 3.1: Open Weights vs 54 Languages - OrcaRouter",
-        "summary": "Cohere Transcribe 2.0 vs Voxtral 3.1: Open Weights vs 54 Languages OrcaRouter",
-        "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02SFVKS19zYXMwUWFXZWxtckhBeHgxQXROVkh0TC0tSjZ1YllQY21FSVVTWUpmVXJCYm1QNW1lMmRJaFdfYl9BTzJ0MXRJRkdsTHJyc2pEMnNEaXJCQ0g4MERkVTZpeVhRbUdVNGU3LWRud0tQcFE?oc=5",
-        "source_name": "OrcaRouter",
-        "source_url": "https://www.orcarouter.ai",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Cohere Transcribe 2.0 vs Parakeet TDT 0.6B: Accuracy Wins - OrcaRouter",
-        "summary": "Cohere Transcribe 2.0 vs Parakeet TDT 0.6B: Accuracy Wins OrcaRouter",
-        "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFJjOFFMY0N3WlFfT3F3MDRqU0RsQnBraXg1eVc4dFhYWmowX0x5ekUxQjE4OVUtcUh5ZXQzMjlqdmpoQUw0a0RSbGV4RWl5OWQtSkhDaTBScmxmZ1lyTGE2QkQxZ2lWdnEzaDVqX2FzUmNJdTZjN3FNc3p2VXB6ODFaR25KQVk?oc=5",
-        "source_name": "OrcaRouter",
-        "source_url": "https://www.orcarouter.ai",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Cohere Transcribe 2.0 vs Ming 3.0 ASR Tiny: 4× the Size - OrcaRouter",
-        "summary": "Cohere Transcribe 2.0 vs Ming 3.0 ASR Tiny: 4× the Size OrcaRouter",
-        "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Rak5yeFg3NFMxUV8tRnlkQlQ4TDNtWEdZeVg2RkpXNnVGTWhNRFlQZVBfaXdBRC1NdWg1dHZickYtZGh6SWgwQ0hxM2NKNlBlcmpSdWJST3ZhbHJRREtveVF6eGlLMmNuTi00ZW00enFHX2xlY2NOMm1OTWJVZw?oc=5",
-        "source_name": "OrcaRouter",
-        "source_url": "https://www.orcarouter.ai",
         "feed": "Google News"
       }
     ],
@@ -2073,6 +2073,15 @@
       "source_note": "July 16, 2026: term sheet signed at $188B valuation. February 9, 2026: closed $5B at $134B (plus $2B debt). June 2026: in talks at $165-175B. Total raised ~$20.2B across 14 rounds, 110 investors. Source: Databricks press release, Reuters, Value Add VC."
     },
     "latest_news": [
+      {
+        "date": "2026-12-29",
+        "headline": "Surventis Accelerates AI Adoption - Databricks",
+        "summary": "Surventis Accelerates AI Adoption Databricks",
+        "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcEQ1Um96T0Z3WlVGRVpSOFZrNHV6M0VPVDdrR1NQM3hYekRUVTVTbV9HaC1vUUJGZzBrcG41N3F1UWx6OWhSa3QwV0o3ZE1zckhlcjJnTjgzQQ?oc=5",
+        "source_name": "Databricks",
+        "source_url": "https://www.databricks.com",
+        "feed": "Google News"
+      },
       {
         "date": "2026-12-28",
         "headline": "The AI Insider Funding Pulse - AI Insider",
@@ -2138,15 +2147,6 @@
       },
       {
         "date": "2026-12-22",
-        "headline": "Databricks Raises $4B at a $236B Valuation as It Open-Sources Unity Ontology for AI Agents - AI Insider",
-        "summary": "Databricks Raises $4B at a $236B Valuation as It Open-Sources Unity Ontology for AI Agents AI Insider",
-        "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5",
-        "source_name": "AI Insider",
-        "source_url": "https://theaiinsider.tech",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-22",
         "headline": "Salesforce Expands Its AI Push as Databricks Sharpens CDP Strategy - CX Today",
         "summary": "Salesforce Expands Its AI Push as Databricks Sharpens CDP Strategy CX Today",
         "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1TYUdxcV9EVGZiMEhkY08wVkd0amZ3TG8yelVablFnX2JlaDVKV1VoaUw4VzdGRHF6WkgzUDFfZUI1VjJydzBJNFhqc3dETktVNVdFbVlITXhrM0pOSE42clNNZGxRZjBwVUJoR3hvYXFLSmRTNTljVWRrcmhSN0JHZTQ1U2RUY1E?oc=5",
@@ -2156,11 +2156,11 @@
       },
       {
         "date": "2026-12-22",
-        "headline": "Your agent's Postgres memory can move into Lakebase now - Buttondown",
-        "summary": "Your agent's Postgres memory can move into Lakebase now Buttondown",
-        "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FbjYwbjhZZ3B5Snc2bS14TjBFX0hZdW9HN3dqQS1iQlpQeWJISEctVEdYR3o3YWJkZ1p3dTBvaENUeHhuWXBMXzlmaGJLdTV4TkNKb3N5MDcxYUstU0dXMWltSWRMdw?oc=5",
-        "source_name": "Buttondown",
-        "source_url": "https://buttondown.com",
+        "headline": "Databricks Raises $4B at a $236B Valuation as It Open-Sources Unity Ontology for AI Agents - AI Insider",
+        "summary": "Databricks Raises $4B at a $236B Valuation as It Open-Sources Unity Ontology for AI Agents AI Insider",
+        "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5",
+        "source_name": "AI Insider",
+        "source_url": "https://theaiinsider.tech",
         "feed": "Google News"
       }
     ],
@@ -2209,6 +2209,15 @@
     },
     "latest_news": [
       {
+        "date": "2026-12-29",
+        "headline": "The Bet Behind Datadog (DDOG)'s Rally - Simply Wall St",
+        "summary": "The Bet Behind Datadog (DDOG)'s Rally Simply Wall St",
+        "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS3RmSmVjX24tTHJRbU5DWjRDRlZrU0F2bkFlRU5KNjVpUzNjWFpnOUo3TkxhaldXNndPVDRyWlpTOEswck8weXlSSVZPT213SUlLY2xJNVVQY3R1cUM2eERDN3NwZ3AzMDV5ajRtSkJBdDk0dXpGYjRFdEtFQWh2Zmo3Rmdna1gtbk5lVzRXZDVoczBnM2NtWlhOM1ZZMnVsZWfSAacBQVVfeXFMT0FDcnN3LXZFUkQ0dVBRbTZ1N2pLa2RSZDBrQXUzWElDR21pZ0ZRQ3BTTDZRQldLd2NhOXVnbk5sdkRBcERVZkVQcVNMeFlfWExFMC1FQ0NFTmt1NDhnSTczakhyT0t5TWNaZ1hLYm5QMWpWY0JsbE5qRFZwZ2NOQjFnVVVrYUoyVVBYV3diNF9OalJKTkprY3M1cXh2UGo3aFQxbGRKU1U?oc=5",
+        "source_name": "Simply Wall St",
+        "source_url": "https://simplywall.st",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-28",
         "headline": "The Single Most Important Metric For Datadog (DDOG) Stock - Trefis",
         "summary": "The Single Most Important Metric For Datadog (DDOG) Stock Trefis",
@@ -2219,11 +2228,38 @@
       },
       {
         "date": "2026-12-28",
+        "headline": "Datadog's Product-Led Growth Model Positions It Well to Remain a Leading Observability Vendor - Morningstar",
+        "summary": "Datadog's Product-Led Growth Model Positions It Well to Remain a Leading Observability Vendor Morningstar",
+        "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPY0taRVVSd1JQZ1ZpREVkMm0xNHVBTUVSbmFMRTRndzdYRjgtcUw4WHJzZmIzODFNLXMtUWZHZGMycTFsS1E3czJiWUFJMFFYMVRBbFNUaHlZd2s5bVVhY0tBVkRJcVlTamphUm1QLWlabFk3WWNya254Zkx0ZjJRTnVKLWdvM0JXRHdyVTJ0Y2JFdW5PVVJXcXAtSGM4UUI4UVNtcUxNY1ZtTUszUkhzcERJUEJsQnJhRWZDZlVYU0FuOHMtc2Vha0hKUXBmM3dUQ2JkdTVZaU5kYkJ4b3VvSzZ0Q19ISU4wWGtLaW5vZW1WUFozZUE?oc=5",
+        "source_name": "Morningstar",
+        "source_url": "https://www.morningstar.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Datadog, Inc. (3QD.F) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+        "summary": "Datadog, Inc. (3QD.F) Analyst insights, Price targets and Recommendations Yahoo Finance UK",
+        "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWW1wSEdFcmlIeFN0QWFBa1BwM2dON3oycTRmZWI2YlZBWXVoa2x2NmhvMWZHMlRxcGxIOXNWTUR6Q29VN1loemhWZ2dub2lfQlhncHI4eFpRTm9UT3QycFBBWlJ2cjRSX2c?oc=5",
+        "source_name": "Yahoo Finance UK",
+        "source_url": "https://uk.finance.yahoo.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
         "headline": "Datadog, Inc. (DDOG) Stock Forecasts - Yahoo Finance",
         "summary": "Datadog, Inc. (DDOG) Stock Forecasts Yahoo Finance",
         "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFJJMjdvXzh6b2o0VUZrX1RYR1F1cFloVFFYNUlndUdhTGpYdlg0TmwtMGRaYzZoTjN6QjE4MXNSbWxpb1lIeWozWWpsVWxINDQ1MGNFaTYyWU1KT2ZuaE5aZXUyTjF2MERzQ3VMNTlac0NpU2hWWDlaY3ZCb0w4T3JybElyUlBDMThnaQ?oc=5",
         "source_name": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Form 144 Datadog For: 28 December By Investing.com - Investing.com Canada",
+        "summary": "Form 144 Datadog For: 28 December By Investing.com Investing.com Canada",
+        "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbVlkMEJVbFhLZ0h6SWotWDF3QkRObk91MVZzbDZ6NVJiRGo3REJvVUtRVmJlN1l0ZklyTXZjRjQ5REwtYklSU2ZvaWpqcWZtTFBoV1hTWk1hZWNaZEUwRlJFRkZCZmNSOXFIMGo4NEh6MjE0UjR3eDhnMFRhWXlxQUthMmJma05yU3NpUkttc3dyTk9rYWx3OA?oc=5",
+        "source_name": "Investing.com Canada",
+        "source_url": "https://ca.investing.com",
         "feed": "Google News"
       },
       {
@@ -2260,42 +2296,6 @@
         "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPalg3eUFENXJrS0JuZ0prN3lLSnVRODZNMjFOZzI1WkhxemstOVRuR0s3eFNiWXFKanFWVXFnOHo2TUhMTHMycF9ISjBJa3Y0U3FiYU1UVnFxNVktVWU3RmZxT0ZZWmtRVG5jQi0xbHZOR0w4XzN2SE40V2Q4NHRfdlQ3SkJHT3BSUnc1SG1iMTFrakhvU1c0d3J1ZE0zMkUwQndTWg?oc=5",
         "source_name": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "Datadog Gains Ground as Control Tower for AI Infrastructure - Seoul Economic Daily",
-        "summary": "Datadog Gains Ground as Control Tower for AI Infrastructure Seoul Economic Daily",
-        "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalFxVHNDWFNHUlVSNzhCSzBjZWU2SkRiNVZrN2ZkV3ZmOEU3Vk1mVnJYZF9xVUtaYk9Nc2FrRzVNZUw3azlWcTdXVnJMdXJSd2p2VEFqWk1wUlo1aFBfd3I1MDFKVVMxRTlXakhtNWp4VHEtTl96OWxJTUJDOUIxSi0ySWdqQkRJYWZWLXZWbXdCdktwSG1yOUsteDhQc3JxMWc?oc=5",
-        "source_name": "Seoul Economic Daily",
-        "source_url": "https://en.sedaily.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-24",
-        "headline": "Datadog (DDOG) Stock Could Be Undervalued On Future Cash Flow - Yahoo Finance",
-        "summary": "Datadog (DDOG) Stock Could Be Undervalued On Future Cash Flow Yahoo Finance",
-        "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb0tSMXlMMXAyUE8tOVJ3d2FzN3JxeW5jdUlKSURHcVRfbDJBNUFPZ0NZYWxNX2xRUTRiVEJvcHp2ZHJhbng2S1pQc012eDRpLV9sR3N1a3hicHpZU1JJcEhVUjdXWTRfTnRUcGRmcGhINlJ4MWRCSnQwZ2lNeVNFYi1BbDY1UlRFRnVPcVVxUzBuWG5KMDZ1SVRDTG5YNGtkMkw0?oc=5",
-        "source_name": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "Datadog vs. Snowflake: Which Technology Stock Is a Better Buy for 2027? - Nasdaq",
-        "summary": "Datadog vs. Snowflake: Which Technology Stock Is a Better Buy for 2027? Nasdaq",
-        "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjhYVk1zS3ZjODVGRWZnZm43cHIyMmg2ak9uYnpCV19BUWtNRm13NnlmazdVVGxVS0l2ekxmVl9nREtMX2VVSEhJUTFja2dkY2JDamh5RWc3cmJUNU05dURUTG9ORHR0SnFKWVpidjg5N2RkS1d3ZldZOWxzSkVhM3ZNY0Y1OWdtYWFOVDBaUEZ1aElsVlE?oc=5",
-        "source_name": "Nasdaq",
-        "source_url": "https://www.nasdaq.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-23",
-        "headline": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend? - Webull",
-        "summary": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend? Webull",
-        "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2ZVoyeU8waXdrcExUdEZpaVlZbzFxS0xoOWtoSDJTclJfekhONVJzUEdZUFBiSml6bDZYN3gwa0d2RW1vSnhTR2FDbTJmRGE2WURUSWhLekY?oc=5",
-        "source_name": "Webull",
-        "source_url": "https://www.webull.com",
         "feed": "Google News"
       }
     ],
@@ -2740,93 +2740,93 @@
     },
     "latest_news": [
       {
-        "date": "2026-12-28",
-        "headline": "Google starts blocking Gemini from encryption-breaking work - The Next Web",
-        "summary": "Google starts blocking Gemini from encryption-breaking work The Next Web",
-        "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGNmei1qdFJtQ05zUk5XRWswYTV1ZlRKX3ppSlE1RklHaVlUV3ZNVmN0SHhLQ3A0NV94U2RGMDd0QTJpNnJRWjE2TDFrbzdsdk9PMzU5LVVPYmprYWNBcXd6R1JUYS10Yi1kdVF0VUh1dXlfRm1CVmpiMlJPSlhscQ?oc=5",
-        "source_name": "The Next Web",
-        "source_url": "https://thenextweb.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Alphabet Stock Is Trending Lower in Overnight Trading Even as DeepMind Tightens Gemini Encryption Rules - TipRanks",
-        "summary": "Alphabet Stock Is Trending Lower in Overnight Trading Even as DeepMind Tightens Gemini Encryption Rules TipRanks",
-        "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaW1yNE5KLTBmQzF3RV9fb3lNb1BpcXRpdzZ3ZnFRcXU2SXd5ekpUTzExY2NBaU5VVkcyVFNKb3VqcnhuTHVBb01XM0xYMmVkenJHbi1yVWtHZFA2WHM5MFVRVEZxYUhjczZRSE1vVjRlZHQ2YktTUGJqM3RKNjJlZnVNNVVHT09FcWdtRDFmR0VHV0IyckxxMmhXQmFPQTZBVGhjbEsxdHFuYkt2NGZCNktyWmtZZXR0RlVaUXlBdktudjFCdENycjZnX2Y5QQ?oc=5",
+        "date": "2026-12-29",
+        "headline": "Google (GOOGL) Adds Gemini Safeguards to Prevent AI from Breaking Encryption - TipRanks",
+        "summary": "Google (GOOGL) Adds Gemini Safeguards to Prevent AI from Breaking Encryption TipRanks",
+        "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2RIOTVqRXlZRnM2UWFIMWlyWXZITWI4VDVGOUR6T0JSQ0x5TldBalNZc09sMkdDbGowcnVvdVdCbTE4SWpUTVZsTk13NjJuOC1Qa20zQWlBZVJhRG1EYllFQno3RjQ2Yk5RaFA1SnpHdER6aWFTaXhRQUxBNWdYZlZ2R2V2akJfTkdCaEVybDhVZk1XMTFGZW9IeEdycWF5Ykg3VldYcw?oc=5",
         "source_name": "TipRanks",
         "source_url": "https://www.tipranks.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Gemini Safeguards Prevent Breaking Encryption, Google DeepMind Says - Quantum Zeitgeist",
-        "summary": "Gemini Safeguards Prevent Breaking Encryption, Google DeepMind Says Quantum Zeitgeist",
-        "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5",
-        "source_name": "Quantum Zeitgeist",
-        "source_url": "https://quantumzeitgeist.com",
+        "date": "2026-12-29",
+        "headline": "A top DeepMind safety officer explains how the lab uses AI to scrutinize agents - Business Insider",
+        "summary": "A top DeepMind safety officer explains how the lab uses AI to scrutinize agents Business Insider",
+        "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlJ2aDNFUzBiT1UxNW9sdU9wY05fQUdDYzhvc0huMG1uUmdkNzNpSWt6MHBacm91Mk5TYkxPUkp5RW9JdnEyX0F6TlZueGd6Mzk4aVVreE9xQk0zTy1NVVN1V1VuaTVadl8ydmhOQ28zbk56Vkhld3l5YTg5Vnp1SUl2aFIxejlkTWdYTTJQYzJVTmNIWTZoSjNrZmVfRmViQTlUQmtyNmFlZw?oc=5",
+        "source_name": "Business Insider",
+        "source_url": "https://www.businessinsider.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Google DeepMind launches two ML models to relieve power congestion for grid operators - Data Center Dynamics",
-        "summary": "Google DeepMind launches two ML models to relieve power congestion for grid operators Data Center Dynamics",
-        "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWGwzRXJPdWx1MFk5TElNUW8tQUViWVFkeVkxVXAxOTdFVkNZMmxYM0ctOXBBSUxhZ0FYLWRuRG9pQW8wc0JPSjZoVWpybmdmZUlaSW5EaEVsSnZjbXVYcFM4SVBzZHVlbXJNM3c2b3NDSDlJOTFzZlVNRkNsbkROZ2JmVUR0aDdHQ1dlbnFBYUNmWE5pajd1S1ZxXzFObm5FUWp1ejJPUmxmVVB0ZU1JcWRsUGZSWWlRUnBHN1ZYZm9qWk00ejMyVg?oc=5",
-        "source_name": "Data Center Dynamics",
-        "source_url": "https://www.datacenterdynamics.com",
+        "date": "2026-12-29",
+        "headline": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon - MarkTechPost",
+        "summary": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon MarkTechPost",
+        "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtd9IBkgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtdw?oc=5",
+        "source_name": "MarkTechPost",
+        "source_url": "https://www.marktechpost.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Google DeepMind Begins Blocking Gemini From Helping Crack Encryption - Latin Times",
-        "summary": "Google DeepMind Begins Blocking Gemini From Helping Crack Encryption Latin Times",
-        "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSEZueDRpMld5eFlCcVc5SUtLeXNqMzRNZTIweklhWGM5ZDc0ZFA0UWtGZHhRd0tDdU9Oa1E5Y19UYklPYW1EREtpWF85ZFhEN2NNaGZxWVVnRGZMa0dENkgxX0Q1R1FzQUFjdXo1eGhxa2FFMWJxcWZLNmtkdUpISFp2QjUzNFZJTHF3?oc=5",
-        "source_name": "Latin Times",
-        "source_url": "https://www.latintimes.com",
+        "date": "2026-12-29",
+        "headline": "Google DeepMind Blocks Gemini From Breaking Crypto Schemes - Bitcoin News",
+        "summary": "Google DeepMind Blocks Gemini From Breaking Crypto Schemes Bitcoin News",
+        "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1NMM2hUSjVLU21QcTU4RV9nSmRUVlhSZ2h5cVFaWmFIcW5qWHdvdE5BcTFpY0RRcTB5TklZNlVrOFVHZWxoTVcxemp4dklvX3U5bWV1NTA0a1NBbTBNX2p5UGJKbFJ3MDBnN2RTa1Q3XzZQejYxRV9jQnRUeEwwZ3JfUk1TdFAtRkE0aWc5eFpLcGl6ZXRzZA?oc=5",
+        "source_name": "Bitcoin News",
+        "source_url": "https://news.bitcoin.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Google DeepMind Moves to Block Gemini From Helping Break Widely Used Encryption - CircleID",
-        "summary": "Google DeepMind Moves to Block Gemini From Helping Break Widely Used Encryption CircleID",
-        "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmNGUGZhYkQ1MWdkQTlzQ0lzMWVqbGlJQ0hTQ01hNlpTWmVwUmlfdXhCQUxZZmFLel85aGdxWW1lN25pTzFDUERpZlhSUVUzWVk3SlY0UlZSMzlEZTJ3a3pZeTRZdFNNc3duei1hWkR6bE0wY1J5UHpHSmNGblZjSzlGUXNDTE1xdVJZNXZ1d2xnRzliVDQ3VllqYUxLQ0RMQkhDMkt3aThKQQ?oc=5",
-        "source_name": "CircleID",
-        "source_url": "https://circleid.com",
+        "date": "2026-12-29",
+        "headline": "Google DeepMind Restricts Gemini's Cryptography Research, Raising Concerns About AI and Mathematics - Startup Fortune",
+        "summary": "Google DeepMind Restricts Gemini's Cryptography Research, Raising Concerns About AI and Mathematics Startup Fortune",
+        "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQk1JaHFfSVhYODFVclJOS2RzVTRlaGpVc3lOOHRHSlZqWnVldkRkRTNTSU9ER3B1ei15QnIwM0xWRTFtU1JzZm9YbDVxSXJkU2VlTzlrTk9vTXc5ZFRUR01LRDJfbDN6N2JNWDItUnkxNEFWZk9lVkp5Mm0wLU4tVlVkU2NhYV8wOHBVS3gzaXpONTNsTDNWYzNNR0pBRl9XQW5vbmtwSS1kMGpiRTNiSUFNNVVLSmljYlo1NzI5MDFoNlE?oc=5",
+        "source_name": "Startup Fortune",
+        "source_url": "https://startupfortune.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Google DeepMind curbs Gemini use for breaking encryption - Resultsense",
-        "summary": "Google DeepMind curbs Gemini use for breaking encryption Resultsense",
-        "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQy1kSzRjcElIMDdvRjFHQlAyOVAwOVd1eEVRVXZrcUFvcjVfX3dNLXpSMlNVNkxrcGIwbEtVUThMQm51bEI1YWJUMy14N1RoUnhaTEllTjhDQktTTHAyZUx6cWJhMjBRNXA5cnM3VWlGU0JkaWZPbnJ3aERFSEwzY1VUSkpaRURjLWJR?oc=5",
-        "source_name": "Resultsense",
-        "source_url": "https://www.resultsense.com",
+        "date": "2026-12-29",
+        "headline": "Google DeepMind rolls out Gemini security safeguards to curb cryptography risks - ET Datacenters",
+        "summary": "Google DeepMind rolls out Gemini security safeguards to curb cryptography risks ET Datacenters",
+        "source": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPVzhBLWNPWlVIUHVPM2pYT3ByR0dETXdSLWkzVjZBUlIxNTNDOTRJbWVMSG91Z0xRbDBmMTNHemNmS2tndzV1LXZVb1dNak5ZOGN1alZjZHZ6VFlvZVdSakhaaTYzOXpiRVUwNWR4T3U0UFl2U1JkOURpU0tFNVZ1YzVxS3g0R19WRlF6cm50ZEt1R0FPNnNtRHQ3dmw3TV9JczduUFVFWHVYdVg2VDNqS09pZzd4VWhERHNpeUlYMWcxVDR2Qk9Ba1FKUmFfQ3ZuRFFYWGFxektBOUpmczV0UE4tbk1xWXJZUWs3X2p5VnR6cGdIbDRBcHgxdUl1NGNFS0ZKQThCNDVGenBsN1BjV0FHelZIbzMyWU0wbGdFNWRmNUNjTmRnemZFNUhyVThtLVJuQUdDUWEzUdIBgwJBVV95cUxQOGhwQmsydEpoeGdqNmE1dEM4SF9lRUVPTGsxaTMzOEFkdWIwQmEydXF2MU41eExHQWpXakg4dEtKNGJ2VmhmSlVLTzY2WHo2YWg1UU1yS3JhV2YzMmVibGZLYWZWR3l2RHFnd0FlUWt4TGdUcjd4RUYzdWw0SnkwWnFyVUwtUFIzbmVOWndaUGlzNmlGM3RfVEJTcEp4UktLal82UC1HU0JmMEhLSGlhLXNFT0V0cDZWak5ZclUtbDRYWW56RGhTdlJaM2NPUTI2RVA5eU5tb18yWC1rVU52cmIwMDUxNVZGU1p5YXJULXUxT1JGSElvbTBLR1hUSU5SMFRz?oc=5",
+        "source_name": "ET Datacenters",
+        "source_url": "https://datacenters.economictimes.indiatimes.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Gemini Cryptanalysis Safeguards Block Using Google's AI to Break Widely Used Encryption - gHacks",
-        "summary": "Gemini Cryptanalysis Safeguards Block Using Google's AI to Break Widely Used Encryption gHacks",
-        "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2pyTHJ2SE9DaVdrZ2VPSWJUb0dGcGxiYzQ4NF9Dc016UURkeHZDYTl5emhIS0o4YjM3Y0MwdGVtMmZ6VmpFb09aSi15LWV6MUtiVmFENXVadG9ienI2RjZaSUhGWEZPZWR5S25zVHNiODFVdDF0UVlUR3I0NmJXd0pwN2JIZHdTMXR4b0gteXA1S1E?oc=5",
-        "source_name": "gHacks",
-        "source_url": "https://www.ghacks.net",
+        "date": "2026-12-29",
+        "headline": "Google Starts Gemini Cryptography Block Reaching Into Complexity Theory With No Stated Appeal - Tech Times",
+        "summary": "Google Starts Gemini Cryptography Block Reaching Into Complexity Theory With No Stated Appeal Tech Times",
+        "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTWNEVVBfMmY5UXdmdTVEbzJhbTVnbDNzQlgwMFRLbHdVQ1JSUGlRZHFCek9sd0l6UXNyNVI3TUlmU1g4MHZCOHR5TGV0SFFsdVBVUFJGMm0tdVJnem9kall6VmhPN0dpc2poV2lKMjVDLUdwTzRDYUI3bzVsekEyTlVUaWVkOVdob3p2Zm5zTkN1Z2I1MGtwY0tUUXdReTJGQzJERjRpOGhSZWgxVGN2LTBtY1QtdGJaaU9Hci1oVmwyTUhZVnVaZmw3c0ZJMTUxX21TUg?oc=5",
+        "source_name": "Tech Times",
+        "source_url": "https://www.techtimes.com",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Google DeepMind Pre-Doctoral Researcher 2027: 24-Month AI and Machine Learning Research Opportunity in India - Global South Opportunities",
-        "summary": "Google DeepMind Pre-Doctoral Researcher 2027: 24-Month AI and Machine Learning Research Opportunity in India Global South Opportunities",
-        "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iMlI2UmhXQ0E2bFh2RktPVUltVXhQM056NjNUZlFadUo4T3dENUtRZW0zZE0tVzF6OVY3UlJBSnpNLWNlZVptSTRVdHhkV3ZvbXp0U3E1ZUxlc2JpY05EZ3Q5Z2FXdHhNZG9ieUV0WQ?oc=5",
-        "source_name": "Global South Opportunities",
-        "source_url": "https://www.globalsouthopportunities.com",
+        "date": "2026-12-29",
+        "headline": "“You don’t want to have a ‘black box.’” DeepMind’s head of security explained how the lab uses AI to test agents - dev.ua",
+        "summary": "“You don’t want to have a ‘black box.’” DeepMind’s head of security explained how the lab uses AI to test agents dev.ua",
+        "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNERwRThTT19Nazd5UEJ5ZkFleWlCYktHVkNFamtRUWJCVU83enhqMTZCc2JhdjhBdDZGcGhJVEYxRDk5elBwUjVmSjRHZ3RfOE9NbmxaTHhOWHZPRUFNVEs5MkktVWZxaFFMeW1FUU5jMzdTdGNIN0k3eHhrYU1iNHRrbnZmU2lfMnlqUDlwQUJ0cXFlRWlEYUJ0Y1pycV9BTlkzSGx1c2hQNzRGUTlwaDBvYUVzMTRVUjFTWVJvOUpDZ0xHc3lpMFJZb1hUdw?oc=5",
+        "source_name": "dev.ua",
+        "source_url": "https://dev.ua",
         "feed": "Google News"
       },
       {
-        "date": "2026-12-28",
-        "headline": "Google DeepMind Updates AI Policy to Address Cryptography Security Risks - varindia",
-        "summary": "Google DeepMind Updates AI Policy to Address Cryptography Security Risks varindia",
-        "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGo0VUp5bTZ6SFd5S3VyS19pMjdHclh4Ukw5MFhkZ2NyN0NOMnp0RnQ3OGowcTdDYmRfN1dQTndFTmxLSUUyaEVKS0QzME0ySzl0LWZHd1FwSEVTSkx6UFkyZUVxMmd4TC1FWlUyRTBhNE9kb0h0U3hrYi00dmpaVWNpZFRCMmw4WDI3a1VIdU9MWDZqWXg3bENwUXQ3a1NyMDM4Uw?oc=5",
-        "source_name": "varindia",
-        "source_url": "https://www.varindia.com",
+        "date": "2026-12-29",
+        "headline": "Google DeepMind Blocks AI From Breaking Encryption: Here Is What Changed - APAC Media",
+        "summary": "Google DeepMind Blocks AI From Breaking Encryption: Here Is What Changed APAC Media",
+        "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX05jMElSaFVhX05lYmVEU0c2N3J0TzRKY2NUUzJSRjRoaGhOY1BMcnp4X2dsY2lqUXFIbHFNZmJVWTlaa1JqNjVEZTFqaHJvZE5YQkVqR0lpaWNfVHBvYXR3VENGMU1oeEVXWGtYRjlSSXBOTGxyWXVfTmpibWFaWjYyWFpuT0NSZU1mSmNoYzhPLWdleENBbXNXTDljdnJsdV9IbkEwN3FTLVAt?oc=5",
+        "source_name": "APAC Media",
+        "source_url": "https://apacnewsnetwork.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Google Adds Gemini Safeguards Against Cryptanalysis - Briefs Finance",
+        "summary": "Google Adds Gemini Safeguards Against Cryptanalysis Briefs Finance",
+        "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXlnbm1FVTVncTl2MnFSNzg5eEprNDFVTW9yOG9QbGRHa0VyUnUtSFF0c3Nub1FTTTdpOUxwY2lhaGxTdFhhR2RqcUZxbi1IaTFkSU9XdUdjNHpZUVpDSzdXMTJFb2pUZ2FyemhvS3laeVlkWTM1UC10a1pZTVdqMlFfWml4dDAxQXhySUlVVjhXdw?oc=5",
+        "source_name": "Briefs Finance",
+        "source_url": "https://www.briefs.co",
         "feed": "Google News"
       }
     ],
@@ -3273,12 +3273,48 @@
     },
     "latest_news": [
       {
+        "date": "2026-12-29",
+        "headline": "'They could pull the plug on us': The European firms dropping American AI - Business Insider",
+        "summary": "'They could pull the plug on us': The European firms dropping American AI Business Insider",
+        "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGoySWRMLTdTN0NyUnIyMzQ4cktIY2w3cEotWTRKQzhZSmVaZTc0Yjdub0w0RHVZOEloSGpVNnhEUnFVR1VSMlJ3c0daUTlQM0MtOENDQmd5SmEyUGpnTGJRZXEyYTlLT0lyVjlESE5ZNlFYQm91TXh6Yk9QUTI1Zi1GekFXTzFtNWhrbXp3NA?oc=5",
+        "source_name": "Business Insider",
+        "source_url": "https://www.businessinsider.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Mistral AI suffers security breach, warns of possible exposure of user data - varindia",
+        "summary": "Mistral AI suffers security breach, warns of possible exposure of user data varindia",
+        "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWJSbXRnS2FlU19KdzM3VU9sV1BjWHM0TEs3dGZ1Nkk2ZEdINXk5TjdzSFB3UlJvWGcxOXdPQzVtZi0wZW1MOG5CLXliNmVtV2dFaU9GRkR3dnNQOXY3MDdUcmZWVnJab2J3ZE4zU0dPcjE4Y1M5SnRJU2dISmd6dDhSdFRORDRQQW5jM1gzbDBMNEZKSEF4YWxXWllORkdUMVBScS1lRQ?oc=5",
+        "source_name": "varindia",
+        "source_url": "https://www.varindia.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "AI company Mistral urges users to rotate their credentials after suffering data breach - Neowin",
+        "summary": "AI company Mistral urges users to rotate their credentials after suffering data breach Neowin",
+        "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVEhGOExoZmVPOE5HWERWVmxMd2dkQ2hKd241MTBYcDQya0RXNG5CM0lTRHB3U1U4MFlFdmtKalkyRWtSVmdGRDN3VVFsWFB2SVlWNFlhZUpNQ1lzbW83TjFTZkJNQUJHRXdQc3Y1TGdjQzlNblQ3cmt6TUdjRTFXVHMzLVdaS2lFdmNVUG9ndmtjTDlIamJ2NHRsMzVqOWxBUExuc01YWDU3dFpma3pEU1Q1cWlUZw?oc=5",
+        "source_name": "Neowin",
+        "source_url": "https://www.neowin.net",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Mistral AI Reports Security Breach Affecting Research Sandboxes as Cyberattacks Target Tech Companies - Tekedia",
+        "summary": "Mistral AI Reports Security Breach Affecting Research Sandboxes as Cyberattacks Target Tech Companies Tekedia",
+        "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWVXS1p0THFKSEJNeTlZMWt5ZHFNcHhPUTc4RHA0c3EtSFBGNUNUdm5FVFdUdThKcGhRWC00Z0ZkQW9RMGFubWd6MVJScnFVdDRkckppWjVhMl9KYms2SktnaDR2VDBNcWtQa0cwWkJRUW5fNWtSSFlRenhkY2NqTEp0ZzJoV0ktT0I1QzZ4LWdxVTRHU0tYSV9IR1h3aUFMZHdMMDk3VmNZNXhleWViLWpCb2IwcWVDMUhtQ3dHNUhzN0Nw?oc=5",
+        "source_name": "Tekedia",
+        "source_url": "https://www.tekedia.com",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-28",
-        "headline": "France's Mistral says security incident hit sandboxes - Reuters",
-        "summary": "France's Mistral says security incident hit sandboxes Reuters",
-        "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
-        "source_name": "Reuters",
-        "source_url": "https://www.reuters.com",
+        "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users - SecurityWeek",
+        "summary": "Mistral AI Discloses Security Breach Affecting Vibe Users SecurityWeek",
+        "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFiUDhMVzBMbkRJY00teGdXN3FETTNhRjFyUlhqZmM5Q0xDcXluYjlWLVl3dEJBTGEwdkxVMHVZdE9lNUw3bW5ZNGhSc0gzUzl4WGtBQ1NzSXBrd1FYOTcwaXM5aEtRaUhZVFRfQW11VXVFSExmcjZsZ2kxd2J4Sk9vSmV1Skh6YlliVXNfOXnSAZYBQVVfeXFMTU9IcmxYdWU1UkR4Umk3WmJwdlVPRkZvRnRpNlJqOC1vMW1DQzJtYXFXcWV3ekQyZ1J5d0dZeGZNaVgwQTJ5bEF5OVh0YnR0SVpEZUlvZC1VbnhhcGhneWxtMTJBd2RQUlVXQWFCRG1HMzFGdkJWZThuMVlseXJsNEtXX1RrXzVLVUdZMXBNYnU2MHcxNnhB?oc=5",
+        "source_name": "SecurityWeek",
+        "source_url": "https://www.securityweek.com",
         "feed": "Google News"
       },
       {
@@ -3310,56 +3346,20 @@
       },
       {
         "date": "2026-12-28",
-        "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users - SecurityWeek",
-        "summary": "Mistral AI Discloses Security Breach Affecting Vibe Users SecurityWeek",
-        "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFiUDhMVzBMbkRJY00teGdXN3FETTNhRjFyUlhqZmM5Q0xDcXluYjlWLVl3dEJBTGEwdkxVMHVZdE9lNUw3bW5ZNGhSc0gzUzl4WGtBQ1NzSXBrd1FYOTcwaXM5aEtRaUhZVFRfQW11VXVFSExmcjZsZ2kxd2J4Sk9vSmV1Skh6YlliVXNfOXnSAZYBQVVfeXFMTU9IcmxYdWU1UkR4Umk3WmJwdlVPRkZvRnRpNlJqOC1vMW1DQzJtYXFXcWV3ekQyZ1J5d0dZeGZNaVgwQTJ5bEF5OVh0YnR0SVpEZUlvZC1VbnhhcGhneWxtMTJBd2RQUlVXQWFCRG1HMzFGdkJWZThuMVlseXJsNEtXX1RrXzVLVUdZMXBNYnU2MHcxNnhB?oc=5",
-        "source_name": "SecurityWeek",
-        "source_url": "https://www.securityweek.com",
+        "headline": "Europe's biggest AI firm hit by cyberattack, informs users 50 days later | Mistral told users to replace passwords, keys | Inshorts - Inshorts",
+        "summary": "Europe's biggest AI firm hit by cyberattack, informs users 50 days later | Mistral told users to replace passwords, keys | Inshorts Inshorts",
+        "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcm9DT3BjRlJxOVdtNU5ucmZnV1E0Rk5ka0JpOFhVOEV5MGotZVNmeWxTMF9tb0c3VV8wdnUwWEpTaXFCb25DYWxVN0FkdjBkb3hFdU94YTJ3NXdyUFkyOFdlSjJNN3ZCN1hoVUxaYVA2OUJyVWl2VTN0MGNSWGFCdHJVclY5aVdLd0wxaGJQYkstRmh2bzdYbmxqMXpUazdDQTRneGNYZE9FN2IwZHM5TVE3VmpZZ9IBuwFBVV95cUxNQ1piYklLUDJzVzVCNWk3SjFoUEVhSDU4S2FvakNjRnFhQlJEMVNaODlTQmEya2M2c1hIQjBBUWoxOGZGX09rSVhaWC1UaEZCOGJvaHgtYjRmb1FCLWtKRUl0cUZlX0UybUNHd0Y1blh2T1RvYWNaZjNJZ3F5cjlzaGd4LXkydEo4a0IxYmRXWmc3QWJKTnpyT1BLR2hxWFNBWmVtUktWczdIQVM4YUo2dEZKM2JWUnJZaGlN?oc=5",
+        "source_name": "Inshorts",
+        "source_url": "https://inshorts.com",
         "feed": "Google News"
       },
       {
         "date": "2026-12-28",
-        "headline": "Mistral AI Breach Exposed Vibe Sandboxes, Customers Told Seven Weeks Later - SQ Magazine",
-        "summary": "Mistral AI Breach Exposed Vibe Sandboxes, Customers Told Seven Weeks Later SQ Magazine",
-        "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94M0RtTks5U2ZjV29qM3VPNXRNNkRxVjUtWi03WGlRUVJQMlpkZmVPOWFMSEJuWk15SDVuMVFwb2R0amVGa1FXbWZGWk5BWVJucXEtVkFHaUNFbDdjOTZyVEFlNEtwVDZwdEE?oc=5",
-        "source_name": "SQ Magazine",
-        "source_url": "https://sqmagazine.co.uk",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Mistral AI Reports Security Incident Affecting Research Environments - Arise News",
-        "summary": "Mistral AI Reports Security Incident Affecting Research Environments Arise News",
-        "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHhWdXBJN3c0VGl4UnVmdDBMUDZOTG00ZXU1dTlNenBtd0JTODdkaVFmQzdUM0MzSXJOanlJYjduMzdWTkpQbHREV2ZmNlM1MU1hYjlVYm5sdVdYdkp5MEZrLVdiRm9uS2E4bHQwVmtQeWUzZndKRDZFY3ZFSHdCaUhlZlBIY3NTeURmN2tvN04tTWpu?oc=5",
-        "source_name": "Arise News",
-        "source_url": "https://www.arise.tv",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Mistral AI Breach: Which Vibe Sessions and API Keys Are at Risk? - Gridinsoft",
-        "summary": "Mistral AI Breach: Which Vibe Sessions and API Keys Are at Risk? Gridinsoft",
-        "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYd0ZwV3Vkbll1SnhTZG56NWxlc0hOdWZyRmR4dUl5YU4ycXFpelBkRzc5eWpTX3lKQkJNZkFSQkZHVUwyTEV5TGppZG5YNTQ1ajdaLWhOZi1rMzRSWmRFZE1tRW9CaVF5?oc=5",
-        "source_name": "Gridinsoft",
-        "source_url": "https://blog.gridinsoft.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "Mistral AI confirms an intrusion into Vibe sandboxes - Observatorio Blockchain",
-        "summary": "Mistral AI confirms an intrusion into Vibe sandboxes Observatorio Blockchain",
-        "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnhmTy1PLXlnV3RUek1mOUJYdlVPR2tWbmNoYmNQWHN3WDdYdUdWRF8zVGxXZ3h1MGZfaU5sckdTbDdVV1BfeGp6ZFkxSzltZWRJV0dUMndUdTYxRmZGTlQ0b2ppRHNKQXZtLWdwd0E4ZEFvc2ltTmRrUWpmSjFodXRmNA?oc=5",
-        "source_name": "Observatorio Blockchain",
-        "source_url": "https://observatorioblockchain.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "French AI startup Mistral suffers security breach affecting its coding workspaces - ET Enterprise AI",
-        "summary": "French AI startup Mistral suffers security breach affecting its coding workspaces ET Enterprise AI",
-        "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX01HQmxxaFdMLWZBelZ3b0REN21FVXRCeHRxZnhfZG1oUk1zWE5ldUZrVThpaU9PVmZpdjF1eHdFWnpPQkc5UUx3ZmFRU01oRHRpOElpTWhqR2NYYjYwdDgwMkFzYjZ5LXZOYmFDS1RaZTh5b0F2MEVvVkJQX1RIWXgtbnJfSXpPRGNEalFDckZQQTVUZ0lBOVNuOVpYTDRIQmM0d0NJVllPcEJ5TGh2OW1LTDNtWVR3Ml9MZ2dIMWFpOVZaQng1MVVxZU5jVnNBTHVxZzhFWnRMbjFOM1ZsNmk1dlBKUEYyU3ZR0gHwAUFVX3lxTE4zMV9yU21fdFBaQVZiWFhSdDllT0xZMUQxWU51VmxVVG0xWGpkWGNKblNLbS1JRlVhTm41Mm41RVZJRF84MXUtel9fZFRNM0FhV1pLQnNZOVdtV3loYUdWTmJ6U1BHaktCWEdqR0pxZ0I2dHZmTG9MZzFQWkMwUmtWanNjZmFJUi14MVZkYWh2NEpCSGNYVUQzajk4d1M3V0hYTFd5d2hyRm9rMlVIVy1fNjRKcVJJSE9QWkYxY1Nqamt1MW15LU9GUXpaNGRJNkdzSmVpdGFsUS1JRHE4Q0w1MWZDdkFKUE95UkxqUFJaRA?oc=5",
-        "source_name": "ET Enterprise AI",
-        "source_url": "https://enterpriseai.economictimes.indiatimes.com",
+        "headline": "Mistral AI says Vibe sandboxes were accessed without authorization - digitimes",
+        "summary": "Mistral AI says Vibe sandboxes were accessed without authorization digitimes",
+        "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjZRdnM4QUhES1JWcVhwczdiV2FvNGxIa2dIMktZMGNfenBKbk5qTzBIamJ3cS12QzlfTF80M0tYT3FObloyajdNQVRwV2UwYWtxblRzazhDclFpRVJHLUdVMFJsVGhvV2lRR2RMQkFIeno4akVyRWxFbzNfZDIwcXE5UEstZ1FLUFFQcmd2SQ?oc=5",
+        "source_name": "digitimes",
+        "source_url": "https://www.digitimes.com",
         "feed": "Google News"
       }
     ],
@@ -3412,12 +3412,75 @@
     },
     "latest_news": [
       {
+        "date": "2026-12-29",
+        "headline": "Moonshot AI opens Kimi K3.2 Flash API with output pricing of $1.20 per million tokens - TechNode",
+        "summary": "Moonshot AI opens Kimi K3.2 Flash API with output pricing of $1.20 per million tokens TechNode",
+        "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXlSMExGbE9mbGNUcVREWXVGcnVIdVlmNTZVeEMtYjBiNnZTM3ZkN0JUVXZVdGltanFQNXI0emRCZGI3TG1CX2ZRZjl0Zk84MVkycUZVX05MMl9HWjVEMllNWWhDNzJ4bWZGbjlZNGNRRkQtUWhWR19Xa0R3WUJLaFcwSllXaEVYT3l3ek5qblhBaUh2MlJjZ05ua1l0QzAzblQ2OFVSTEs2OHF3TDJkQVNpaUtkeVQ3?oc=5",
+        "source_name": "TechNode",
+        "source_url": "https://technode.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Investing in Moonshot AI | How to Buy Pre-IPO Shares - Securities.io",
+        "summary": "Investing in Moonshot AI | How to Buy Pre-IPO Shares Securities.io",
+        "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3NlVmd2bU1SVUZnS1VvMFFaRUJidHQ2MDZuNklTSXRDVndNMVNEVnMzYkY4c25JZ2hITU54cUNkYnhuQk5tYTZidlV6QjNZTkhZblBraHliV3dyTmJheFpyRE15dk1JUl9rb3hMaWktTmlQbXRlTUpqVm9ubHhOQWh5RQ?oc=5",
+        "source_name": "Securities.io",
+        "source_url": "https://www.securities.io",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance - AI Weekly",
+        "summary": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance AI Weekly",
+        "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5",
+        "source_name": "AI Weekly",
+        "source_url": "https://aiweekly.co",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Shanghai Targets USD127.4 Billion AI Industry, 10 Trillion-Parameter Model by 2028 - Yicai Global",
+        "summary": "Shanghai Targets USD127.4 Billion AI Industry, 10 Trillion-Parameter Model by 2028 Yicai Global",
+        "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXdJOC1FbkotcEJFam1iZVVrd2stVk5xaERUb2RwYkR3V1E0NjduWHlYeTVrZmR2YVhiZ0lHWWd2d1RTblk3RFcxMjUwTDhoS3JrZVhxa1hIWkF2YWZrclcwVHhSQnVNVDR5Q2NZMHctU2dHUEdUUDhOcmhaUkRMZG52LTJLOFVlYXUyWEl3Y3NJQzczcEI1VFY1cWR2MG5hLUZ6LTlrS1NaZVp5VVYtZkJuQQ?oc=5",
+        "source_name": "Yicai Global",
+        "source_url": "https://www.yicaiglobal.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Quanqiugou Daily Briefing - 2026-12-29 - Buttondown",
+        "summary": "Quanqiugou Daily Briefing - 2026-12-29 Buttondown",
+        "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOUxMbXB2c09xMzlhUHZxb0FjQ1hSdTY0Z2JrOUlQU0Y5cHYzZ2RtaXNfUFhFUHhGcWJMeVMzaHZiOVVnWHdkWEhtS2ZfMHo5bGJIWnlhUzdJbTRLSW5sRS1zQmJRVFVsMWVUZ1lybmh5enN4dmtxTXFBNTlMQ1RLT2luN0dRQQ?oc=5",
+        "source_name": "Buttondown",
+        "source_url": "https://buttondown.com",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-28",
         "headline": "DeepSeek, MiniMax and Moonshot AI post flurry of embodied intelligence job openings as Chinese LLM firms pivot to robotics - BigGo Finance",
         "summary": "DeepSeek, MiniMax and Moonshot AI post flurry of embodied intelligence job openings as Chinese LLM firms pivot to robotics BigGo Finance",
         "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WVdVYXRyUFpIUlZfN0VXcjkxWW9UM0dtdDlaQVNjS2ZrN1VPZWVod1ZWSkRSS3hnSV9ZTlFwNEhZdDRSRDBkQ2hNT1RFMV9Ld3d6WEFoWUtsQUR2RHVfT2lrV2hENEhHZ0kyVHI5dFRfUmVQZkE?oc=5",
         "source_name": "BigGo Finance",
         "source_url": "https://finance.biggo.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount - Superpower Daily",
+        "summary": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount Superpower Daily",
+        "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3c2ZlFuVHBMc2JqREhSdUU3ZWVhMjZ1alpIN1gtZmMwRFdSWF84TjJ0b0xuekJndmFjenAwZUJJM1otSFI0aV90cjVrRmlBM0djczl2aVVheXpSYktOQ2w3WV85bFFBT3VfdVVuZ3B5VFRlbkp5ZGZuMjhicHc1VnZsWWxfZ0lRa2NUeFNyVjBlWWZ5SUxUVGlmNFhlVjNhNk40MHhVT2V3WXg0QW1J?oc=5",
+        "source_name": "Superpower Daily",
+        "source_url": "https://superpowerdaily.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Moonshot opens the Kimi K3.2 Flash API to developers - عرب هاردوير",
+        "summary": "Moonshot opens the Kimi K3.2 Flash API to developers عرب هاردوير",
+        "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByM0h1emp3ejBwWlFXc1RSZTV0d2Z5am5TNGEzV3ZGT2xSVUVnNUt3N0l1REVyaVJCZERkRkRqcFR5cUZNdkNSS0J5QlVZZnlTMWZBMmNqZHpkcHdORmk0ZDNB?oc=5",
+        "source_name": "عرب هاردوير",
+        "source_url": "https://arabhardware.net",
         "feed": "Google News"
       },
       {
@@ -3436,69 +3499,6 @@
         "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
         "source_name": "Nikkei Asia",
         "source_url": "https://asia.nikkei.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs - Newswav",
-        "summary": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs Newswav",
-        "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5",
-        "source_name": "Newswav",
-        "source_url": "https://newswav.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "China's DeepSeek, Moonshot Adopt Huawei Chips to Cut Nvidia Reliance - Asia Business Outlook",
-        "summary": "China's DeepSeek, Moonshot Adopt Huawei Chips to Cut Nvidia Reliance Asia Business Outlook",
-        "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZTdQc2NGc0sxc2xIQzNWR3NOWGw4N2lnNENvSHd6QmNobFp2YXJBLUVNdGx3RVM2OEU1ZVRMUWFkWHdmV2ctNjFLc2NMbklNODF6MkZ3Y0hvWldRQm9NamMwQ2l3OExGbGtRWTF0WTFTNUpLNUZQY1NfbTZnWko2eXZTZFBtSHdDRFUtOS0xRXdXYTctVFpQMzZlMUpXOXA5cnJGTy1HekxyM3lYVkoxRTMzdWdiQzJrZ0M5cXB1UEM?oc=5",
-        "source_name": "Asia Business Outlook",
-        "source_url": "https://www.asiabusinessoutlook.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "AI Is Getting Shockingly Cheap. Could That Be the Biggest Threat to the AI Industry? | by Bhawna Yadav | Dec, 2026 - Medium",
-        "summary": "AI Is Getting Shockingly Cheap. Could That Be the Biggest Threat to the AI Industry? | by Bhawna Yadav | Dec, 2026 Medium",
-        "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaFZQRGhDX3JCNXhSNkZ2R1ktSFJmcEp4aFJVZVhnYVdVXzVJNTVsQ0xKWHl3MmhFMFRZbUMyRVlGRUZfM0x4a2dwRE1wQl82dUpfWld0LXdzWmw5WWZERnFISTdreHFFcFdvNEZuSTM1T2FjUjZjbkoxUF9sc2x0VkhsaXNnVHZ5aXRvWDFGWE1yWEhJN1hjYXVidy1DbVE1U0YtMHNweHYxRnNXODZFVmhFcHRtVDZudlpRbTBxTXRPT2ZKbHc?oc=5",
-        "source_name": "Medium",
-        "source_url": "https://medium.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-26",
-        "headline": "Venice adds Moonshot AI’s Kimi K3.2 Flash with anonymized multimodal access - Crypto Briefing",
-        "summary": "Venice adds Moonshot AI’s Kimi K3.2 Flash with anonymized multimodal access Crypto Briefing",
-        "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OdmQxQ1BGRTZiZXZTcEREWVFST1hnbEJmMTc3Rk42ZFZlMFVyakJpQkNodGFJVXhreGg2eUNTUmQ4azFmYllGajEzaFBmUjd4Y2dNbkN1S001b2M3dHh0SHNTZ0NZbFJFUzlMTFBYNXpEUQ?oc=5",
-        "source_name": "Crypto Briefing",
-        "source_url": "https://cryptobriefing.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-26",
-        "headline": "Is Kimi AI Safe? Privacy, China and What Moonshot Does With Your Data - Fello AI",
-        "summary": "Is Kimi AI Safe? Privacy, China and What Moonshot Does With Your Data Fello AI",
-        "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQ0VrY2tDTlQtRVprYUIycXZiNGxOX1ZUdXNLUjE4YVVSZnBYTkhYUENvUjM4bTR0a2lDTk5yY1NwWUJrQ1ZYVg?oc=5",
-        "source_name": "Fello AI",
-        "source_url": "https://felloai.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-26",
-        "headline": "Is Kimi AI Safe? Privacy, China and Your Data (2026) - Fello AI",
-        "summary": "Is Kimi AI Safe? Privacy, China and Your Data (2026) Fello AI",
-        "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQ0VrY2tDTlQtRVprYUIycXZiNGxOX1ZUdXNLUjE4YVVSZnBYTkhYUENvUjM4bTR0a2lDTk5yY1NwWUJrQ1ZYVg?oc=5",
-        "source_name": "Fello AI",
-        "source_url": "https://felloai.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-25",
-        "headline": "ByteDance’s former AI chief Wu Yonghui is out at company, now in the US: source - South China Morning Post",
-        "summary": "ByteDance’s former AI chief Wu Yonghui is out at company, now in the US: source South China Morning Post",
-        "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXdUazQ5LXRCbjd4ZWlSRzUzNlM0X3ZkNkNCSkI3a2N2Wk54U2lUSUdIWVZYVDk0dHFpeGQ2R1BiY3NwOTNacVlkVktWNy1PRHIwaG5GY0RjYzZ1QUJMTGY5YThsWmNfVmlCLU5FbDh0QzkxWnFuWEtlZnloRl83MC1OYWg0R1ZJai1fWlpoX2JCdWx1VFFPOER2WWZ6ZGY4bnYtVzNBdHMtOUFxcUdMWFNITk4xaTRydUxz0gG7AUFVX3lxTE9kR0pjY3ZmM0pGODNvSk5IYjhRRFV3RXE2bXZiTW10RjEzNTF4WldXekFSNF9rVzA2bjFJaklITnpSUGt4S2tveFQ0djJvZGhXV0VhVGNuZnlvVXJuLWhSMG9JdTZkWlc2dXBMczY0b2t0c1dLVndjS0hYSFNiWGZYYTU0M2FjYTdDOWE4SDBWaDIxYTZGVW01blJYdkRzOE8zbVZ0N1BCa0Rzd1ZiVmhnM2pDekFOUnlYTG8?oc=5",
-        "source_name": "South China Morning Post",
-        "source_url": "https://www.scmp.com",
         "feed": "Google News"
       }
     ],
@@ -3967,7 +3967,7 @@
         "feed": "Google News"
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-17",
         "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture - Financial Times",
         "summary": "Trump-linked firm sets up vehicle to invest in Bezos AI venture Financial Times",
         "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEJzcnNqbmlUR254WnJSY0NmZFp3QkFUUzdiNTFoVHM4d2tXQTg0MnJQeUhoN2toY3ZPTVduLWQ3bUxZb1d3NUoyeF9JOTlLVUh2VmhNcU5wWDFpWHp5eWhjVU9PQlhOaGthemZsdm5oSkp0VDR2Y1F6YXpJbHREek9VeF8?oc=5",
@@ -4081,15 +4081,6 @@
       },
       {
         "date": "2026-12-28",
-        "headline": "Oracle says Safe Superintelligence uses its cloud services - Tech in Asia",
-        "summary": "Oracle says Safe Superintelligence uses its cloud services Tech in Asia",
-        "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmkwbTFmYWhIVENiamo5d2RqeTViXzJXT0VKbVI0d1hxeUUzVVhpbGxZWjh4LU5rRzlLS0dpd3F4NkVvYzhlWWlrVm9LaENDM0Vuc2VZTlpSdXg3c0xFNHhZTjFkaXlmS2VSSmktZkJzbzFDWlJVYjkzLTlaTERDOHBR?oc=5",
-        "source_name": "Tech in Asia",
-        "source_url": "https://www.techinasia.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
         "headline": "After 2.5 Years of Training, Is Ilya's SSI Finally Launching Its First Product? - 36Kr",
         "summary": "After 2.5 Years of Training, Is Ilya's SSI Finally Launching Its First Product? 36Kr",
         "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wQTk2T25sYmxmNTJpaUNGaHJUNTdsaFRuaFBGZWVRa2VudGxCOU9nWHZxYzlLYVgxdVZDam9IZzVkTzMzMXNDUGpOVTQ0OUNrWHFB?oc=5",
@@ -4104,6 +4095,15 @@
         "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWEFHRmZzUnZObm9jdElMNFVpdlJoR09NT3Zicmw3c3ZES0JoQW1OZmxGX2FyUFVjV3NwR0EzWUxMNU9WbTIzUEFsclRINElvTFpYYlIwN19nSVpidDdNZ21UY1E2S1VTYldyZzJIbVM2a2pqNmdtQ2JGU1hBQngzbllPTWR0aXZPR3lTLVVlb0VXekNEOTVoa09NUXhxV2FDR0tWb09reFJkOFpFODBMQ21MMVVzM005RnlsZlMyYV9acFlGMGNVbTQzb1lzTm5OYlNzYjRnNEFrZw?oc=5",
         "source_name": "CXO Digitalpulse",
         "source_url": "https://www.cxodigitalpulse.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "Oracle says Safe Superintelligence uses its cloud services - Tech in Asia",
+        "summary": "Oracle says Safe Superintelligence uses its cloud services Tech in Asia",
+        "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmkwbTFmYWhIVENiamo5d2RqeTViXzJXT0VKbVI0d1hxeUUzVVhpbGxZWjh4LU5rRzlLS0dpd3F4NkVvYzhlWWlrVm9LaENDM0Vuc2VZTlpSdXg3c0xFNHhZTjFkaXlmS2VSSmktZkJzbzFDWlJVYjkzLTlaTERDOHBR?oc=5",
+        "source_name": "Tech in Asia",
+        "source_url": "https://www.techinasia.com",
         "feed": "Google News"
       },
       {
@@ -4291,11 +4291,11 @@
       },
       {
         "date": "2026-12-25",
-        "headline": "Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy - TradingView",
-        "summary": "Japan's Ministry of Economy, Trade and Industry to Provide Sakana AI With 22 Billion Yen Subsidy TradingView",
-        "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUDRDZ1dCRjhmaldwVHI0N243UnB0S1JUY25MNGNnNEgyV0VzQUpibnlCR0UxeW9RN1hOTHJpaUJkZ3hjTmkzSjJnTWYtZTJMbFRCNWJQcUdxSXM3ZUxUZWJDYTUtTUE2RDlOdWdXUmhrXzNtQ3dvQXlETnhQeFA1RE5lWDIwV2FIM1M0RUNWNEhtbV9rcTBOY0RocVRIMU8xcTV5Mi1IMmZFamhjZEFCX2VOWEVFcU50RnpMb2NpWGxrU1ZNcnRmb3E2ajY3TV9HbWtIM2Vmc1Z4R01uc2RGVHlTbHJ3ZmFrRG5HMWJicw?oc=5",
-        "source_name": "TradingView",
-        "source_url": "https://www.tradingview.com",
+        "headline": "NEDO selects Sakana AI to use AI agents in developing new models - Superpower Daily",
+        "summary": "NEDO selects Sakana AI to use AI agents in developing new models Superpower Daily",
+        "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2ZJWmJNbGFod2lCOE5sWDZNWEhSX1RKc3VlcGFhRXJta21xSlhkSGZqMFZvMkxTM1Q4Mm5ZVml4NVR3b0tmQkZ4ZXBuODFHX2ptMWd3TmlHV1REdlM3YWhycmYyS3hWQlhmZUxrSnVoSzBvOU1oU2ZmRjk4bDdxOWg3SG8zUW0zbzh0UFd6OWpERmR6WTFJcm83Wm1YbGs?oc=5",
+        "source_name": "Superpower Daily",
+        "source_url": "https://superpowerdaily.com",
         "feed": "Google News"
       }
     ],
@@ -4470,6 +4470,60 @@
     },
     "latest_news": [
       {
+        "date": "2026-12-29",
+        "headline": "NOW Stock News: ServiceNow Sued for Securities Fraud Over Alleged Misstatements about its cRPO Growth Issues - Morningstar",
+        "summary": "NOW Stock News: ServiceNow Sued for Securities Fraud Over Alleged Misstatements about its cRPO Growth Issues Morningstar",
+        "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOE1MdEpuYmJ0QUM4OGxDUXRaem9LVnVtOU1IcXZpZ0ZxR2V1NTNaNi1zQ1RndVNleU9LamYxOENQTXh5aThRa054bGJ0R1poN2Zjb2FQdjdzZnlGbzM0R19OcDFScVpmdGlVdVVWclpmTnlkY3B6RGtCNUJHR2MzOTBwYkNVRURUSy1nX2dJcWYxMGsxcmhld19TUHVkd1pZM2J0RURzNHJFVHVZLXNLOTFLcGJCUjVFNExGMkRrbndRNVoyX09mQjdUTmFTSUNNcG5uYnZ4RmJWUl9icXZ6Nm9QcmtEWlF6OHhUQ182NkRWWXhVN05LLXdpeks?oc=5",
+        "source_name": "Morningstar",
+        "source_url": "https://www.morningstar.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "CERT-In flags multiple vulnerabilities in Apple products, Apache Tomcat, & ServiceNow platform - The Economic Times",
+        "summary": "CERT-In flags multiple vulnerabilities in Apple products, Apache Tomcat, & ServiceNow platform The Economic Times",
+        "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5",
+        "source_name": "The Economic Times",
+        "source_url": "https://m.economictimes.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Did You Lose Money Investing in ServiceNow, Inc.? Robbins LLP Urges Investors with Significant Losses to Contact the Firm for Information About Their Rights Against NOW - Business Wire",
+        "summary": "Did You Lose Money Investing in ServiceNow, Inc.? Robbins LLP Urges Investors with Significant Losses to Contact the Firm for Information About Their Rights Against NOW Business Wire",
+        "source": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVjN6Nk9LSUp0MV9YUnMwdUtVNFZxbjl3c3UxYkRyLWpaWHQ2OTRmaTVYdkdIMkZXMFNKNFIwdHhpdERBSTFTcjNMczNyaTVhcHZxVTdPMUFBdDdjNTQtOTlIUGY4ZlM5V3dSamRXZ3ZuQXZCUnV1NkNUa2lzdGtrUVFnVUwxdVdsc1BJYXFPVm91bS1FSmFLZVRwb0pDVndCZEUtNVhteVdSZ0tDS1dJNXNNVTJPMGFtNnF5bWdOOVFua1ZyNE5vVGVDQ0JpMGxUMm9UNElLUDdmMmZ0SkFzSlhKVDduclgzTmdMNUpRMFVxYlZmYng2cGs3d0Q1WGxLVElyc3ZDd1ZrOTF2QWJKU3k4LWJWZTBGOE1DZF9CS0dzWnpxV3JxY2ZlWE1XU25WcE1MdWZtSllXWG9tVlZiY0stSmZldw?oc=5",
+        "source_name": "Business Wire",
+        "source_url": "https://www.businesswire.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "If Meta Wins Enterprise Agents, It’s “Bigger Than SAP, Salesforce, ServiceNow” Combined, per Jason Lemkin. Salesforce Holders Should Worry - TIKR.com",
+        "summary": "If Meta Wins Enterprise Agents, It’s “Bigger Than SAP, Salesforce, ServiceNow” Combined, per Jason Lemkin. Salesforce Holders Should Worry TIKR.com",
+        "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa1lsV2NNMTBROXNiV1ZkSGlzSmRzQ2kyNEtxbFZVQWlUZjdjeVdJOVR2UzZJdFZsaWhZWWlQTjVYaVlialZPNHAzbWtvbWRsUW5RVzdIOGcyWXBWZFhEYWNoblNNRU5EcWc4ZWlDd3ZRZmcwSi14MDVtTk5PSFFJcjBxSVlORW56d0ZmN1BZSXFoOGxBa0swS1IyVW0xZzlnZnVTSG1GbTlSVXV3ZkhnQ2tOZzgyMGd6SV94MDdSYjg4U05OcXZGS0lxbWY0UFVMN3E0VUU5azdtaGc4ajJIU1BsSmQxejRZN05qMC1R?oc=5",
+        "source_name": "TIKR.com",
+        "source_url": "https://www.tikr.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "ServiceNow stock weekly forecast: Resistance at $80.26 caps any recovery efforts - Traders Union",
+        "summary": "ServiceNow stock weekly forecast: Resistance at $80.26 caps any recovery efforts Traders Union",
+        "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGJLRzZQaE9hNEJIaW14clZoenA1a1hxdk1hT1FWNlVObnZxN1BmSGJzRFF0Zjl4dFZnR1oyandIRFlsR1REbndvM2hGeDdvOFExNXBxd0RnbFViOHd5bUwwcjFqd3R4Um9Tci1ROERZX19RM0VwMmpWWmFsTWNqU1BsMUhXSU00SmZjQzh4aDdOUQ?oc=5",
+        "source_name": "Traders Union",
+        "source_url": "https://tradersunion.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "ServiceNow (NOW) Paid $7.6B for Armis; $5.3B Is Goodwill - FourWeekMBA",
+        "summary": "ServiceNow (NOW) Paid $7.6B for Armis; $5.3B Is Goodwill FourWeekMBA",
+        "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVByWmd6ZW1WZ0FYSm1neWlqMTA2YlNiU1hjUGYwTE1JQjVaWXpNaGdWV2pBVFBBZWFlWFZWWS14czNhNzlRdm1kakF1WE8tb2ttaVpnNEViQVFuY0ZRUHZWZk1NSnE5bDU2M1UzUW9pOXpuQkQ5RTE2SHpZU0p3ZU5lcHlLdUotb1RrdA?oc=5",
+        "source_name": "FourWeekMBA",
+        "source_url": "https://fourweekmba.com",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-28",
         "headline": "Salesforce, Microsoft and ServiceNow Are Betting on AI Agents. Which Stock Has the Edge? - Benzinga",
         "summary": "Salesforce, Microsoft and ServiceNow Are Betting on AI Agents. Which Stock Has the Edge? Benzinga",
@@ -4480,83 +4534,29 @@
       },
       {
         "date": "2026-12-28",
-        "headline": "INVESTOR DEADLINE: RGRD Law Announces that ServiceNow, Inc. - GlobeNewswire",
-        "summary": "INVESTOR DEADLINE: RGRD Law Announces that ServiceNow, Inc. GlobeNewswire",
-        "source": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdjBfN1liXzBSRjU0WmVCRHJzdllfdHFlQi0ta2RrQlk2OGl4NTVYVGhnLWk1dkRwSU9obXFsNWJkYzdXLTBGbzdxUmpGaW1qUVVPTWRsVWNtdXA5T2ZjdFRuZ1E1SUFSdDl5cVZULVFjY3pFWmc3ZHVwZlJyX3d2enNjdjBvX2lHbWxOLUFiWDlhTGJYTkp6b1dUZ1ZySi1iTDBsNWFrWnNwY1ZoY05DM0dZVGx5ZEYwb1JsX0dLQlZmRWZQNXRVcUN4dktQdVhkSjBfaHhPSEE0WWhvbFdJcGp6OWc1SjdzSVNGS1B6bVBlMk1qYVdLQUZVWThka05NLTJpcVBrTURfS09FdS00MjJpOGZpNnJ2SXMxWG40b3k4WXdxcVB1WDREY2NsNDFKTW5sRmc4M3Rvbnh2R2hrOUxLTF9CZHN1c3BlZENtYw?oc=5",
-        "source_name": "GlobeNewswire",
-        "source_url": "https://www.globenewswire.com",
+        "headline": "ServiceNow’s Brand Evolution starring Idris Elba, Created in Partnership with 72andSunny - Roastbrief US",
+        "summary": "ServiceNow’s Brand Evolution starring Idris Elba, Created in Partnership with 72andSunny Roastbrief US",
+        "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXNvZVNfbzBwWmp5V3hxRGR3TDQ5MmVpSGxId0R0VGh2dVJZZUdSVXNGWFpPYnh0dS1lZ3FPNGpIZExwLWxqTl9MZ0VtNTRycGh3alVDaUZFOFlWVW1aOEUyR2FUNXlwT3d6Tkg1NGlMQXROeXpWUU5wZjFiRTEwc1cwc0d0dDIyaDJFYjFyRHBha1ZNeWxHVFVMR2tQbExNRmI1ZXVBbFhQOVBHd0E?oc=5",
+        "source_name": "Roastbrief US",
+        "source_url": "https://roastbrief.us",
         "feed": "Google News"
       },
       {
         "date": "2026-12-28",
-        "headline": "A ServiceNow securities-fraud class action alle... - Pluang",
-        "summary": "A ServiceNow securities-fraud class action alle... Pluang",
-        "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWVGOXpyT3JLRVhmdWFnWEtwTnRSUnZ3VlNnUHl3UDFkSV92SHhHcGx6cEFDczZjYndsck5yMGRZczkzQWVHRzNLY3k5b1ZrbVloMnN6Z21rUUtldE1rSjZvanNaM3ZMY2FrUEJjbjdpeTdYWkl6SEdBNHBmazZXM0Z1SmFzcWNTUW8xQVJkY0FVSDZGbE0wSTRR?oc=5",
-        "source_name": "Pluang",
-        "source_url": "https://pluang.com",
+        "headline": "ServiceNow Options Spot-On: On December 28th, 63,684 Contracts Were Traded, With 1.34 Million Open Interest - 富途牛牛",
+        "summary": "ServiceNow Options Spot-On: On December 28th, 63,684 Contracts Were Traded, With 1.34 Million Open Interest 富途牛牛",
+        "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzQzWXdvRl9rbXY1cTFrcXJ2SVJJcGEzQTR3dldOYTdGYk04OHBOSkNlTjR2NHZCbXR1TXJ2bWQwYnlMZ0xlSDB5R1Q1OUxWTlFSd0JWcmV5azdvbC1LUnhUZUNwTjNmYTVNZUxLcE9zRGMyTERSMm9jaUF0TlBZQ2hnZ1JGU2pZTXU2QmcxaGNLMFR3M0dxU250d3NVTWpienBIaTdGVDQ5M2M?oc=5",
+        "source_name": "富途牛牛",
+        "source_url": "https://news.futunn.com",
         "feed": "Google News"
       },
       {
         "date": "2026-12-28",
-        "headline": "A lawsuit alleges ServiceNow misled investors a... - Pluang",
-        "summary": "A lawsuit alleges ServiceNow misled investors a... Pluang",
-        "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHJMdWJuVzZLN1dKOWw5MnhuVjJOam9pbXA1dVMxYWIyLVphUjlBcDI0eTdrSXdwdWRlaVlpYm9hVjYya0w2VHkwc19DYWhxejFfbDRnbTBRRm1Bamt0dGdlLUxWTmJMVWROTlp0cjM5dHdaeGJQQ3hzRHQ0TmlQTXFZRUJ2a1U?oc=5",
-        "source_name": "Pluang",
-        "source_url": "https://pluang.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-28",
-        "headline": "ServiceNow faces a securities fraud class actio... - Pluang",
-        "summary": "ServiceNow faces a securities fraud class actio... Pluang",
-        "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFJIaHB4eV8zNklaMk9KWkVFTGdOMjdueWszckpIamdHaFJUN2tJN2UyNlJXVVV3c3NWUHBMMWlySENRU1l4QW1aQlpwaEhDVTlLblZoc2szOXduTU9STzZtdWFLeE1hYU02R0lqZzRTeldDQXNURi1KY21Rd1JFQUJtUS0tT1NJVGZSLWhQWjFpdzQ1RXdOV2F2d3A?oc=5",
-        "source_name": "Pluang",
-        "source_url": "https://pluang.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "ServiceNow Zero-Day Gave Agencies 3 Days to Patch - shattered.io",
-        "summary": "ServiceNow Zero-Day Gave Agencies 3 Days to Patch shattered.io",
-        "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
-        "source_name": "shattered.io",
-        "source_url": "https://shattered.io",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "What Does ServiceNow (NOW) Gain From Its Largest EmployeeWorks Rollout Yet? - Yahoo Finance",
-        "summary": "What Does ServiceNow (NOW) Gain From Its Largest EmployeeWorks Rollout Yet? Yahoo Finance",
-        "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmMzOUZQOUVnLWhmSVI3MWp5aEhZRWF6akN3cFlGLUppa2E3aHNkV1VwN19nYV9udDAxclI2ZGQzMkM5djk2SDFQTGVDNDZlUGJzVklOa0k1eEpuLWdPWkhMVlQxT3FoRnRra005T3Z4QVh3bXpiZGVIVnhJcDllcnJFMzkzTHdhU2Z3Rk8tdUtrVlZMTDFZN2djMGM?oc=5",
-        "source_name": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "ServiceNow, Inc. (NYSE: NOW) Investors: Bronstein, Gewirtz - GlobeNewswire",
-        "summary": "ServiceNow, Inc. (NYSE: NOW) Investors: Bronstein, Gewirtz GlobeNewswire",
-        "source": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRnA4Q0psZllsd0pCOTNnUkVvVTZhU0pORnpmMHhtWXY5YzI1aHFvZVBfeDRjMHFMN21RQ1lQaUtuQlJWMHVObVFhVk9mUG1jYWxPYm52S1NiMk1oSEVmMFlJQ0dPeV9SV242V1puZWNuUDFGV3pRaUNFS1FrR3V1TVBzektOeWc1NHhKVk82ZDM1YlFSbFRXakZVQmdUSFlJbGEyRHA0YkVuOHd5NGxXVF90MDNvN0MzWmxidGF5TEtSNzdFUVFGY29paWhSLXMtM0RaUlE4Y1NtSmlEREJrU1lITUNEYW5Ec1pzTlNpUXN4R01CZWNTUlJlMUJ3QWF3Y0RTX1lmMUhJdnZUSkE2WFJ4UWM5NGs2YVBlc1dxUDh0VEFmS19zV2FsN0RTVzJ5Y3dCT1FENURMdi14MmREWHRXWEVUVzdfWnVPZWEzY3RsZ3BKa1hkOGFHMFUzSlZVZkJNMEZsTUM?oc=5",
-        "source_name": "GlobeNewswire",
-        "source_url": "https://www.globenewswire.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "How Investors May Respond To ServiceNow (NOW) Class Action And EY Rollout - Simply Wall St",
-        "summary": "How Investors May Respond To ServiceNow (NOW) Class Action And EY Rollout Simply Wall St",
-        "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2xQQzF3cmFYeExEYUkwU0JLWW5JenpOb0RHZ19XWFFrSUpkcmRfdGIzVWg3Q2ppeUFlUnB3UWpQUnJyajU2NnUwazE5VmJRYzVvUjJsV2d6ZHJqcjhfb2lKclZ3dEZDQ3phZHkwYUd5dExBQWZlSVBpeGVKdE96RDI4S29BQ0s3TDdyUW13NlJENjUzbTBaRlNTMDNoUVpUNzdJYUttT01yYlpZeTNpeTBxcXhqS2k0ejB0T29DWXo0QjZn0gHKAUFVX3lxTE1jdFlaNG1uZEQ3UTV5Yk5uZFZBMnFQaEM3MExqZjZyUUN2NHp1b1k3QkFNaElLc2JudjYyMWVJRXJRWFFWekVZXzU2OHhqMkNHYUJaNVFiZDVVdVFvQS1RSXZMREpfNkhyV2tRTkNYZkdGclhybnU2Q1lhMVFrUkcwd1E3Uzhhd0dVd2Q5dmFNYWtCaVZfM2NRWXB4a01LSThKbnFqQktjWGdaZWNGV1hMemFxeHdCOHVHT1RWWG9wU1Z3TUNiM3VZSmc?oc=5",
-        "source_name": "Simply Wall St",
-        "source_url": "https://simplywall.st",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-27",
-        "headline": "ServiceNow faces a securities class action alle... - Pluang",
-        "summary": "ServiceNow faces a securities class action alle... Pluang",
-        "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDNFUElOSXJ1OHp4MzBYdXJlcUZYTmdRTUdOWXdocFJuRXhETU5XMU4zaVZselBlV0dwb1VUaU9BNFRkR1RBNGoya2RCMTVfd3BKa2Z1MjhiUW9XSFpPM29nQ1doWTliaHU5WkNwUzhPeXlmY3JKaDFTYWhKM0pnMkd0Y0dKUWxaektIT2ZvMU9sUFFtUEFycHhLUHQ?oc=5",
-        "source_name": "Pluang",
-        "source_url": "https://pluang.com",
+        "headline": "What's Next for ServiceNow, Inc. Shareholders After 27% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline - PR Newswire",
+        "summary": "What's Next for ServiceNow, Inc. Shareholders After 27% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline PR Newswire",
+        "source": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNenFFUnBkOTNVcTZWSHNrRHk3X1paZUViSE5kbDRiSmxfX3B5bXpCLXY1R3FLQUllSGlLYWRpcFp6b0FnbV9uSVMyLXRjY2NEUl9sbnBJRGkydFRhRGhoYk9TdTNXdDFoY0h2bE5GVkpaRnNTT1hTYTZ3YlNHOUV0S3B5Zl9HclR2dGs3LWRvcVFFaDU1eEliTXhXRldSeUwtSXhpdUxISjRib05hMDg4SFZCa0tHaG5LOGhHdm44d0VSV0h4MXZSLXFkTWNaTTBQTnVzRW05V0hNWDlqNTdWYUp3S1MyUnd5V0NWZ21xQV9idERlWEtoQ0twVjE5SHRIVVdObzVsY3puQzVtUFlTOGZaTWhGTkxseFpiT0w0RFp1RFEtN0NmR1poTG5HMkJaVENXTzVQdDR3QQ?oc=5",
+        "source_name": "PR Newswire",
+        "source_url": "https://www.prnewswire.com",
         "feed": "Google News"
       }
     ],
@@ -4600,12 +4600,30 @@
     },
     "latest_news": [
       {
+        "date": "2026-12-29",
+        "headline": "Snowflake (NYSE:SNOW) Attracts Bullish Coverage After Strong Quarterly Results - Kalkine Media",
+        "summary": "Snowflake (NYSE:SNOW) Attracts Bullish Coverage After Strong Quarterly Results Kalkine Media",
+        "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd2VMYzNWalhUV3VNanJmQkRCUnE5aEZ0NjFfSEZxN2QweXpOdmhnTXdvY0JBd3pSQzFLTi00dks5SW52aS03S2x6YUpJbkhEUWpkRnhiUlpvcEV4Y0F5ZGhCSmNkN05LYTh0cmhBeEZuRC1kaHpsV3dXZ1FmN0RldUFiNHRieWJqeUgtQl9IVWwxZjVaanYwLWpRM3dBUzl1RG05aUlzbjQ4RUU1MTUzR2RaNDF4RVVCc1BHWWZ3?oc=5",
+        "source_name": "Kalkine Media",
+        "source_url": "https://kalkinemedia.com",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-27",
         "headline": "Snowflake vs Databricks: $2 AI Credit vs 28-Day Trial - shattered.io",
         "summary": "Snowflake vs Databricks: $2 AI Credit vs 28-Day Trial shattered.io",
         "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYm5EREVlLXlKekFvRXNrVS15SkczQ09xNDhNRlNEUGd2NXVNT2RzRHo4RjlmWUtzbTFNU1JGaWlISjlaWFo0dGJMbDd4Rm4ycGxyOUpMVGJjWEtreXJvMzhYcWdDRTRsQWdKZEZlNWhTVV9jVnl1ajJXd1FEVFNBVE1UYnA1WlZkd0pVMG1tMlk?oc=5",
         "source_name": "shattered.io",
         "source_url": "https://shattered.io",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-27",
+        "headline": "Snowflake Stock: Is the AI Data Cloud Moat Worth the 36% Pop to $255? - TradingKey",
+        "summary": "Snowflake Stock: Is the AI Data Cloud Moat Worth the 36% Pop to $255? TradingKey",
+        "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3o5UUhMVzBDQVZneWJid19uX1lPQWxjdWROU21JNVBmNTV6OUhpd2tXNGhXX0xsVVhYMGM2b2dCZlduX1JCYUZlQm5WX1Q1TnVnb056Q3YtcW9PU2lqR3JJRlRnMVNQaHp1Ti13dG9aaG5FQ2JwaFA1NHZIMDJ0M1psQ0pvS0diRUVtRTlkTzdHWlRqMHM2RW4zaVg0TzFIWEM1RUNFSmZTQW4yOF9wZ3dNWlJfdjRB?oc=5",
+        "source_name": "TradingKey",
+        "source_url": "https://www.tradingkey.com",
         "feed": "Google News"
       },
       {
@@ -4670,24 +4688,6 @@
         "source_name": "Simply Wall St",
         "source_url": "https://simplywall.st",
         "feed": "Google News"
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "AI Trends for 2027: What Data Teams Need to Know",
-        "summary": "Six AI trends for 2027 backed by 2026 data: agents in production, data readiness, a wider data stack, new data team roles, AI cost and runtime governance.",
-        "source": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-trends",
-        "source_name": "Snowflake Blog",
-        "source_url": "",
-        "feed": "Snowflake Blog"
-      },
-      {
-        "date": "2026-12-21",
-        "headline": "MCP Gateway: Connect Once, Use Everywhere | Snowflake",
-        "summary": "Cortex AI Gateway brings governed MCP tools to CoCo, CoWork, Cortex Agents and Automations. Connect once, use everywhere with RBAC and tracing.",
-        "source": "https://www.snowflake.com/content/snowflake-site/global/en/blog/mcp-gateway-governed-tools-snowflake-ai",
-        "source_name": "Snowflake Blog",
-        "source_url": "",
-        "feed": "Snowflake Blog"
       }
     ],
     "sources": [
@@ -4731,6 +4731,24 @@
       "source_note": "Closed $2.5B funding round Aug 4, 2026, ahead of Hong Kong IPO (seeking $12B valuation per June 2026 reports). Co-led by Shanghai SDIC Leading Fund and China Life Private Equity. State-owned investors. Previous Series B+ was ~CNY 5B (~$719M) in early 2026, with Tencent, Qiming, 5Y Capital participating."
     },
     "latest_news": [
+      {
+        "date": "2026-12-29",
+        "headline": "StepFun Announces Step Code Desktop - remio",
+        "summary": "StepFun Announces Step Code Desktop remio",
+        "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR2RCX0ItV2QzT2Iyek5UZ3h5ZjlVdkhBNGVQNzA3bE85SXNQd3djbWJXTUEtTUdIaUxyNXpVNUdDd1hmX3RUbGcwUUZxMERGY1o2dVctSDhVYmFpN0VVcmNYUEdYMWgwakp5UFFEVmhqS0k?oc=5",
+        "source_name": "remio",
+        "source_url": "https://www.remio.ai",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-28",
+        "headline": "StepFun Launches Step Code Desktop, Offering Limited Free Credits for Long-Running Coding Tasks - InternetNews",
+        "summary": "StepFun Launches Step Code Desktop, Offering Limited Free Credits for Long-Running Coding Tasks InternetNews",
+        "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMnRNa2VSWUh2UkRPU0hwRGNqSWpacjRBWWJCbm5sS0hGSXVQZnlhellYQUlOTU9HdGFSN2NzcFgwZlRnUWtsOVJrOEZuRGlyWmNDeHhKazFFeU11X1RSOHpmU01IZVZieXc1OVgxZGJGTkswdUNxekpEV3NUQ2xkU2taX1B6akZaXzZ5LXl2cG1qVFNRZmRRYmNsUXJfRmhwRzdSMnBldEZmX01zOEFRNDFPLXM3YjU2VE9YandLRHAzb1dhT3FOVw?oc=5",
+        "source_name": "InternetNews",
+        "source_url": "https://www.internetnews.com",
+        "feed": "Google News"
+      },
       {
         "date": "2026-12-25",
         "headline": "Zheng Qinwen's family enters embodied AI via private fund; China's Zhongke Diwuji becomes a unicorn - BigGo Finance",
@@ -4801,24 +4819,6 @@
         "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXU0c0ZicWpWMWxpbjdGb3V0ZjF6V0xXZlpHYUp1emVDemNOYWtRbWNFd255d1YzT0xXcFBTbDhXblZGV2VrQlc3ZWlraEhuREVjYnlFQnBBRTFhYWNPSEM3MDNMS1BNUmxSZm52cTBoTVdCbFEwOXZYLVJGaENBcGFB?oc=5",
         "source_name": "Bamboo Works",
         "source_url": "https://thebambooworks.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-07",
-        "headline": "Stepfun, Infinigence said to delay IPOs amid investigation into Shanghai party secretary - digitimes",
-        "summary": "Stepfun, Infinigence said to delay IPOs amid investigation into Shanghai party secretary digitimes",
-        "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ1dSOHpoSzcweW41T1dXV2JldXlwUHVrX3JCNEVsWlhNRjdUaDh0X0FiREpoWDhtQjdJRHY0bkpldmlHYTBvU051NUoyN0FyaF80cmpDV21NLURzS0t6X3RnNFB0bTBWN2Zmd1FUVUlKNHV3b05nRXBfSzN4RTM0YkNaNzJSNG42eTI3UkIzeDJSRGk1UDRQQmQzN19uUQ?oc=5",
-        "source_name": "digitimes",
-        "source_url": "https://www.digitimes.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-05",
-        "headline": "StepFun and Infinigence halt Hong Kong IPO plans after Shanghai party chief's downfall, Reuters reports - Dealroom",
-        "summary": "StepFun and Infinigence halt Hong Kong IPO plans after Shanghai party chief's downfall, Reuters reports Dealroom",
-        "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQi1kQmlybXFKRUZZWjh1SXVIMll3NmYwWkRSRGpIM2xiaHRvUHJ2aTcxVTdXVTZGNnV2Ymc4VEY4RzlCeE5fNng4NG1NNHFWdnUxQXVkYVR0REdZT1hjaWpjQ1hhUWtwTG9EeHNvWkFrMDh0NWJzQnU0QmdYSjFDb0l0M2JpYWMtNVgtc2dIakdYd2lfZUlfRXBWM0pnOWZwZVVZUzMwakczbXlnQjhPaDFNTkZTYzN3dTVRRnpkMTRBN0NVR01iUmxHVjN1TG5IRXc?oc=5",
-        "source_name": "Dealroom",
-        "source_url": "https://app.dealroom.co",
         "feed": "Google News"
       }
     ],
@@ -4918,20 +4918,20 @@
       },
       {
         "date": "2026-07-30",
-        "headline": "Rockstar AI expert Devendra Chaplot was working with Elon Musk, now Sarvam steals him from xAI - India Today",
-        "summary": "Rockstar AI expert Devendra Chaplot was working with Elon Musk, now Sarvam steals him from xAI India Today",
-        "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdEJSbXl5NXZNOGRYaE0zbG1sRklwVnpqU2J4dTZJTEwxV21BVXE0d0NSZjFCM2dBYXlHckpIY1Q4SjBGNmVoSmZQcnpPR0VIaVN2dVNOS3R0bThudlhXYlFjMEdfRVhiQVV0UVBmY3FrLWhPWC1SREpOeGtKX3gxZ0pBeWZLVTVzdFpCUVpoNUhSUGZSMmN3dXNadEtQWk43VXFqOTlIWUdOVm1IZzlCOHUtUzR0T2J6UnBYeXpTYzcwNEZGeTV4Nnl1SXR1cWR2Z2YxMzBVb3BPc2tCc3hTTWFLaDdsTHc5Wjg2RGtESdIB9AFBVV95cUxPYzFnZ3puME1WTDlUd1hsamdPc1BtVVlXb3VmNy1DeDB5QTVrbjQ0VHBuZVhibmNxN0xfeDUxMFBkbXVGc1hMTnlLMzRlMFg0YTU1emZGLU9pNFR2TTlENzlPb3IwbFBGLW1lRW1pR285U1FKaHEyYXU4bEdQNXJmYUprWVlFWndVU0dKX3ZDTlU2eG04MVZHa3I3bWdQRVRxZFNYZzRiN3lDb3FGRV9yYWFtTU95VTNISkpodGdxajZ0ZE44d0pQdmppOFJSUThzWmhYQXBVSklPdkVRN1RGd1J2Vk5Lano1bEZlOWJUZldHazFp?oc=5",
-        "source_name": "India Today",
-        "source_url": "https://www.indiatoday.in",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-07-30",
         "headline": "Top AI expert Devendra Chaplot, formerly with Elon Musk, joins Sarvam from xAI - The Hans India",
         "summary": "Top AI expert Devendra Chaplot, formerly with Elon Musk, joins Sarvam from xAI The Hans India",
         "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVo1RkJEaU1zYzVlcU9paTNLWG1HaXI0am4xb1d0MFowaVVEbHM4bGNSZVpnRlhQYXhjLWhNZHBFd3htaURlbUE0RGZ0ejB4VXVYbDdDSEhiUU91UUNLZkJkbzFmdW1ISG9SbzQyZEY0cHNKeDRzOEhGNXdYeWJ0dS1oUEJxRFIzOGVFMEQ4emhpZU0xUDMwZ1g2bE9CbzdjSk1XQzVBcUc2MHNhQUVudVRVdzctbXlORkhZX0xfVVBIaXQ1T2fSAcsBQVVfeXFMT25nZDBFanZIWkhzOWY4T2NRSHJZV1BhOVg3VElpWEh5VmlMb0FTZUJ3RnlwWTkyYmhaOFphdjBEQ1NMQk1US1N4OWxYS0NUYU94SkMtYXNxVFFHaGQ5cTB2WEhlZEhlOTJob09odEpxeE5RbjJIcGhUcEcwdVl3MHlIb3ZuWnJfbThnaTFZZTFYaU13bGNDUUd3c0hxa2t6ZVctTFRxNzFZWklmbzU0anc4cVg4dDZNcm9FTzNEMWU2czdtdTNUaDJQSnM?oc=5",
         "source_name": "The Hans India",
         "source_url": "https://www.thehansindia.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-07-30",
+        "headline": "Rockstar AI expert Devendra Chaplot was working with Elon Musk, now Sarvam steals him from xAI - India Today",
+        "summary": "Rockstar AI expert Devendra Chaplot was working with Elon Musk, now Sarvam steals him from xAI India Today",
+        "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdEJSbXl5NXZNOGRYaE0zbG1sRklwVnpqU2J4dTZJTEwxV21BVXE0d0NSZjFCM2dBYXlHckpIY1Q4SjBGNmVoSmZQcnpPR0VIaVN2dVNOS3R0bThudlhXYlFjMEdfRVhiQVV0UVBmY3FrLWhPWC1SREpOeGtKX3gxZ0pBeWZLVTVzdFpCUVpoNUhSUGZSMmN3dXNadEtQWk43VXFqOTlIWUdOVm1IZzlCOHUtUzR0T2J6UnBYeXpTYzcwNEZGeTV4Nnl1SXR1cWR2Z2YxMzBVb3BPc2tCc3hTTWFLaDdsTHc5Wjg2RGtESdIB9AFBVV95cUxPYzFnZ3puME1WTDlUd1hsamdPc1BtVVlXb3VmNy1DeDB5QTVrbjQ0VHBuZVhibmNxN0xfeDUxMFBkbXVGc1hMTnlLMzRlMFg0YTU1emZGLU9pNFR2TTlENzlPb3IwbFBGLW1lRW1pR285U1FKaHEyYXU4bEdQNXJmYUprWVlFWndVU0dKX3ZDTlU2eG04MVZHa3I3bWdQRVRxZFNYZzRiN3lDb3FGRV9yYWFtTU95VTNISkpodGdxajZ0ZE44d0pQdmppOFJSUThzWmhYQXBVSklPdkVRN1RGd1J2Vk5Lano1bEZlOWJUZldHazFp?oc=5",
+        "source_name": "India Today",
+        "source_url": "https://www.indiatoday.in",
         "feed": "Google News"
       },
       {
@@ -5257,6 +5257,42 @@
     },
     "latest_news": [
       {
+        "date": "2026-12-29",
+        "headline": "Zhipu AI and MiniMax HK Stock Slides: Assessing Pure-Play AI Model Equities - Phemex",
+        "summary": "Zhipu AI and MiniMax HK Stock Slides: Assessing Pure-Play AI Model Equities Phemex",
+        "source": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtakhyaXp3MGpyYzBIMUNkQXZ5ay1LeHdFM2k3V2xNZ1drMncyVWQ2TE5Qb3dWdVlxWldYQ1RUc3lMUkNfRGh0Uk45d3NKbnVPaFhtQWQ4ZE9rc0hTZXUzVlJGX1VVam5mSTZxX3FPemJ1UQ?oc=5",
+        "source_name": "Phemex",
+        "source_url": "https://phemex.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Zhipu AI vs MiniMax: Who Will Be the First to Break Free from the Revenue-Generating Yet Non-Profitable Growth Predicament? - 36Kr",
+        "summary": "Zhipu AI vs MiniMax: Who Will Be the First to Break Free from the Revenue-Generating Yet Non-Profitable Growth Predicament? 36Kr",
+        "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YaGx1X1RxcmNucnQwZmNJV3F1Z2p0RXVjTHVBZ08xNFUzaDNNQTkwdEIwa0ZlVUJYVkxwXy1EN25sekxGczJRN3JwSXRsaWVETzBj?oc=5",
+        "source_name": "36Kr",
+        "source_url": "https://eu.36kr.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "‘Absolutely Brutal’: China’s Tech Stocks Are Getting Crushed, Facing Worst Year Since 2008: Alibaba, Tenc - Benzinga",
+        "summary": "‘Absolutely Brutal’: China’s Tech Stocks Are Getting Crushed, Facing Worst Year Since 2008: Alibaba, Tenc Benzinga",
+        "source": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNSmFFMnVzblowajdwNHdCMFVkZVFBNmNOSlY3RzdaTUNxdGtSZTYwS0NBckxNeERPQVI1SkxEM3RpUThhaFZMVmJVdWpKd1NyWFFRNWV3SG04cV9KMXhfbXprTVNKMnFOVDI3UmdvR3ROckl5ODBlcHFnSFVrTmdUU0pJczRNZ0xtTTdjWm8xQ1RmZDE2VXpkLTV5VEs4bHNKZkpHeE1uUC1Gd2JqSUlfOWQydzBxLTMtbTJFbEx5X3N6UXRhTjItN21TQkVCZWpteUk4eUtpVTdHMzhGM2cza3RIRUVuYUFkejFla2ppX3Fzbk1Xekd3LWk2bGZRRkVrZ25kbXpyNUhfSjVmMHNWZnhIVDdKRWMtSGI0Rw?oc=5",
+        "source_name": "Benzinga",
+        "source_url": "https://www.benzinga.com",
+        "feed": "Google News"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "‘Absolutely Brutal’: China’s Tech Stocks Are Getting Crushed, Facing Worst Year Since 2008: Alibaba, Tencent, CATL Down Over 40%, Zhipu AI Plunges 80% - TradingView",
+        "summary": "‘Absolutely Brutal’: China’s Tech Stocks Are Getting Crushed, Facing Worst Year Since 2008: Alibaba, Tencent, CATL Down Over 40%, Zhipu AI Plunges 80% TradingView",
+        "source": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPblRlUUVINzBYSG16bnNmaXRkSmJrUTVBY2w1YUlHX2JQQWliZEE3dDJHWjVoTkxlMXl4LXpoNHJDU19XMzJaMGsxc3pjdnlKSHpkTW90U09xOFpESFFpN2psY1FpZUs2bVVDOFJncFlQUjR1YnZFOTljRnM3VGFqZUhobklaMzZhZXdtd3lQVmtidEVsVkV0dHp0MmhHLXNSamtjV1hJOXBFcEl4dWVIZlZuTVlWTWR4X04xUmpwSXpXaXEtOUhMQVpfaGNwRkloalNlR2NaUGV6dFIwRGhGVUhEU3I2THFJOW9YZHVvMDBoZXMxcG5ENERoeVRzX2xVVmtGc180SzhBeE5UY0R3NDl4RXZ0MlRWYmM5TlpzaFNsUUw2dVE?oc=5",
+        "source_name": "TradingView",
+        "source_url": "https://www.tradingview.com",
+        "feed": "Google News"
+      },
+      {
         "date": "2026-12-28",
         "headline": "Zhipu and MiniMax shares trade more than 80% below their 2026 highs - Startup Fortune",
         "summary": "Zhipu and MiniMax shares trade more than 80% below their 2026 highs Startup Fortune",
@@ -5308,42 +5344,6 @@
         "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjBfV1RNVGptT2hYNk5raEQtT25uTGdaWVViZnJEcFBmOGdBWGJaYVlka1ZxOXF3ZkF0a3J1NVNURlkwd0hIY09oWDhVVW1hR3ZIZ3F5OTEwVWdSTUprR3J6Xy05bUFJSFVMZmw0WTh4LXZjbVB3Y0dHTDBBQjU2WFI5a1pPYXVGTzFSeW5idnBySVZtVTlrd1pvSmF3a0o5ejRJazdya0ZSLXdQSXoxXzlHQ2FkaGJEUjloYVRfVzE?oc=5",
         "source_name": "Caixin Global",
         "source_url": "https://www.caixinglobal.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-13",
-        "headline": "Why Major Tech Giants Refuse to Abandon Unprofitable AI-to-C Business - 36Kr",
-        "summary": "Why Major Tech Giants Refuse to Abandon Unprofitable AI-to-C Business 36Kr",
-        "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdFZFbjZPejFtYjRJeUR4RV9lUklTTnZZMG9SX19mb1FOcDZiQkVDRHJCeVQzcHdJbDdqWTB4S1ptRi0xNWdsZTQxclBMWFdwOHFJ?oc=5",
-        "source_name": "36Kr",
-        "source_url": "https://eu.36kr.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-12",
-        "headline": "Tracebit Finds Game Lures Can Delay AI Agents in AWS Security Tests · cyber.hendryadrian.com - Howl.Link",
-        "summary": "Tracebit Finds Game Lures Can Delay AI Agents in AWS Security Tests · cyber.hendryadrian.com Howl.Link",
-        "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXaE9DNnY2NUxnQlFGeGQzQTQ5c1dJZEd0RFhsMDVzQ3l5Q3NlWTZNdkVQY0cwbjlHUGhR?oc=5",
-        "source_name": "Howl.Link",
-        "source_url": "https://t.co",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-11",
-        "headline": "Advanced AI-Powered Crypto Investment Research Platform - SoSoValue",
-        "summary": "Advanced AI-Powered Crypto Investment Research Platform SoSoValue",
-        "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxbENWbVRrd1hOMFNKRVFGUWRzdHNIRXdsSlBoZElvV1F3Tm5yRUM2QTJYUTVlU0Y4eUxKc0tiTFdKaUpRejV6WUtqdkVNekZ5cUpSQWdmbERjRVAyYTl3MUgzQmk5NjlFUDc2d19B?oc=5",
-        "source_name": "SoSoValue",
-        "source_url": "https://www.sosovalue.com",
-        "feed": "Google News"
-      },
-      {
-        "date": "2026-12-08",
-        "headline": "Large Models 2026: Who Leads the Global AI Race & Who’s Just Tagging Along - eu.36kr.com",
-        "summary": "Large Models 2026: Who Leads the Global AI Race & Who’s Just Tagging Along eu.36kr.com",
-        "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMcF84alJxa0JXd05qSXlZak1FWnVlY3hMYXFYMWhGaVZrV2FyeG5xc3RQQVpwb0I3VXJtcjlRUDhLOE11Q2M0MkpSeGpqWUVCRF9n?oc=5",
-        "source_name": "eu.36kr.com",
-        "source_url": "https://eu.36kr.com",
         "feed": "Google News"
       }
     ],
